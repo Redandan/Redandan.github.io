@@ -537,7 +537,7 @@ e=A.f(d,C.c,x.J)
 w=e.aOQ(t)
 v=C.j.a_(v,2)
 u=E.lW(m)
-e=n.bsA(e).length===0?"":", "+n.bsA(e)
+e=n.bsz(e).length===0?"":", "+n.bsz(e)
 t=n.ax
 s=A.K(8)
 j=j.b.C(0.16)
@@ -569,7 +569,7 @@ if(u>0)v.push(new B.DZ(A5.hu,o.aOT(u),!1))
 t=q.z
 if(t<=3){u=t<=0
 s=u?D.aHQ:K.e7
-v.push(new B.DZ(s,q.bsA(o),u))}u=!e
+v.push(new B.DZ(s,q.bsz(o),u))}u=!e
 if(u&&q.Q)v.push(new B.DZ(A2.fh,o.gaOS(),!1))
 if(u&&q.as)v.push(new B.DZ(D.aHq,o.gaON(),!1))
 if(q.at)v.push(new B.DZ(T.Dy,o.gaOM(),!1))
@@ -585,7 +585,7 @@ for(r=0;r<v.length;++r){s=A.a([],o)
 if(r>0)s.push(M.fu)
 s.push(new B.alC(v[r],92,12.5,12.5,p))
 C.d.A(u,s)}return A.bd(A.G(u,C.l,p,C.e,C.h,0,p,p),p,C.w,D.abo,p,p,P.dT,p,C.af)},
-bsA(d){var w=this.z
+bsz(d){var w=this.z
 if(w<=0)return d.gaOR()
 if(w<=3)return d.gaOP()
 return""}}
@@ -984,7 +984,7 @@ return A.c(h.a.Jl(new B.auk(q.a,f,o)),$async$Jf)
 case 12:l=a2
 if(!h.RL())A.X(C.bx)
 k=r.b
-k.bCJ(k.gbvb()+f)
+k.bCJ(k.gbva()+f)
 r.b9S(h)
 u=l
 w=1
@@ -1653,4 +1653,4 @@ D.adb=new B.b1i(0,"openProduct")
 D.zD=new B.b1i(1,"addToCart")})();(function lazyInitializers(){var w=a.lazyFinal
 w($,"eC8","dWz",()=>A.aw("<\\s*agora-action\\b([^>]*)>(.*?)<\\s*/\\s*agora-action\\s*>",!1,!0,!1,!1))
 w($,"eC7","dWy",()=>A.aw("<\\s*agora-product-list\\b([^>]*)>(.*?)<\\s*/\\s*agora-product-list\\s*>",!1,!0,!1,!1))})()};
-(a=>{a["ImDXuTPNWVdetpGDp6Sbm//eG5w="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["vMZkWlj1S6rpqmVIY/9yUODvUr0="]=a.current})($__dart_deferred_initializers__);

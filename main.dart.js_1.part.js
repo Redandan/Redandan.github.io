@@ -47,7 +47,7 @@ case 5:v=8
 s=$.b6g()
 x=11
 return A.c(s.cw(),$async$Ty)
-case 11:s.bhr()
+case 11:s.bhq()
 k.m(B.i,"PWA signal service initialized",null,null)
 v=1
 x=10
@@ -173,18 +173,18 @@ break
 case 5:return A.j(null,w)
 case 1:return A.i(u.at(-1),w)}})
 return A.k($async$RN,w)},
-bnK(){var x=0,w=A.l(y.g),v
-var $async$bnK=A.h(function(d,e){if(d===1)return A.i(e,w)
+bnJ(){var x=0,w=A.l(y.g),v
+var $async$bnJ=A.h(function(d,e){if(d===1)return A.i(e,w)
 for(;;)switch(x){case 0:v=C.dn7(b.G.window.location.href,new C.c0f(),new C.c0g(),y.h)
 x=1
 break
 case 1:return A.j(v,w)}})
-return A.k($async$bnK,w)},
+return A.k($async$bnJ,w)},
 akV(){var x=0,w=A.l(y.v),v,u=2,t=[],s=this,r,q,p,o
 var $async$akV=A.h(function(d,e){if(d===1){t.push(e)
 x=u}for(;;)switch(x){case 0:u=4
 x=7
-return A.c(s.bnK(),$async$akV)
+return A.c(s.bnJ(),$async$akV)
 case 7:r=e
 if(r==null){x=1
 break}x=8
@@ -233,4 +233,4 @@ w(C.c0e,A.A)
 w(C.c0f,A.bT)})()
 var y={e:A.C("Nn"),c:A.C("v<A?>"),h:A.C("bW"),z:A.C("V<bW>"),l:A.C("fL"),g:A.C("bW?"),q:A.C("A?"),v:A.C("~")};(function lazyInitializers(){var x=a.lazyFinal
 x($,"eAX","dVV",()=>new C.c0e(A.b4("VersionUpdateService")))})()};
-(a=>{a["MxRxRUD2G6PENxPYAmDVYCITj7w="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["sX4jL9wmkSLOM5B9cIIrgcYW94g="]=a.current})($__dart_deferred_initializers__);

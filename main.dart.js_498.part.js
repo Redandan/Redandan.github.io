@@ -164,7 +164,7 @@ v=B.eg9(d,r)?new B.d8n(d,r):s
 t=d.ay&&d.gHs()?G.ca:A.a0(p,s,s,18)
 w.push(A.cq(t,s,A.d(q,s,s,C.X,s,s,s,s,s,s),v,m))}if(o){m=n.rx
 n=A.hh(s,s,s,s,s,s,s,s,s,m==null?n.k3:m,s,R.n1,s,D.aDc,s,s,s,s,s,s,s)
-w.push(A.fg(A5.dA,s,D.bFW,d.Q?s:d.gbsP(),n))}C.d.A(x,A.a([C.n,A.bA(C.a6,w,C.bC,s,8,8)],u))}return B.F_(k,l,A.x(x,C.m,s,C.e,C.h,0,C.k),D.aCM)},
+w.push(A.fg(A5.dA,s,D.bFW,d.Q?s:d.gbsO(),n))}C.d.A(x,A.a([C.n,A.bA(C.a6,w,C.bC,s,8,8)],u))}return B.F_(k,l,A.x(x,C.m,s,C.e,C.h,0,C.k),D.aCM)},
 eg8(d,e){if(d.gHs())return"\u63d0\u4ea4 TG \u7fa4\u8cc7\u6599\uff0c\u5be9\u6838\u901a\u904e\u5f8c\u5373\u53ef\u67e5\u770b\u7fa4\u7d44\u6536\u76ca\u8207\u5206\u6f64\u6d41\u6c34\u3002"
 return e.c},
 egb(d,e){var x
@@ -591,7 +591,7 @@ v=w.r
 v.ok$=x
 v.k4$=0
 w.a7()},
-bsR(){var x,w,v,u,t=this
+bsQ(){var x,w,v,u,t=this
 if(!t.d.gag().eZ())return
 x=t.c
 x.toString
@@ -613,7 +613,7 @@ x=v.f
 x===$&&A.e()
 w=y.p
 x=A.fS(u,A.bd(A.x(A.a([t,C.n,A.bZ(!0,u,!1,x,E.wg,!0,u,!1,u,u,u,u,u,1,u,!1,u,u,u,u,u,!1,u,u,C.G,C.J,u,u),C.n,A.bZ(!0,u,!1,v.r,D.Qn,!0,u,!1,u,u,u,u,u,4,2,!1,u,u,u,u,u,!1,u,u,C.G,C.J,u,u)],w),C.l,u,C.e,C.F,0,C.k),u,C.w,u,u,u,u,u,C.A),v.d)
-return A.be(A.a([A.aK(P.bG,u,u,u,new B.cAd(d),u,u),A.cX(D.aaK,u,v.gbsQ(),u)],w),u,new A.ah(520,u,x,u),u,u,!1,u,D.bFO)}}
+return A.be(A.a([A.aK(P.bG,u,u,u,new B.cAd(d),u,u),A.cX(D.aaK,u,v.gbsP(),u)],w),u,new A.ah(520,u,x,u),u,u,!1,u,D.bFO)}}
 B.S0.prototype={
 R(){var x=$.aa()
 return new B.ahM(new A.b9(null,y.w),new A.al(C.K,x),new A.al(C.K,x),new A.al(C.K,x),new A.al(C.K,x))}}
@@ -630,7 +630,7 @@ w=x.w
 w.ok$=v
 w.k4$=0
 x.a7()},
-bsR(){var x,w,v,u,t,s=this,r=null
+bsQ(){var x,w,v,u,t,s=this,r=null
 if(!s.d.gag().eZ())return
 x=s.c
 x.toString
@@ -648,7 +648,7 @@ if(x.length===0)return"\u8acb\u8f38\u5165 Telegram Group ID"
 if(A.bD(x,null)==null)return"\u8acb\u8f38\u5165\u6709\u6548\u6574\u6578"
 return null},
 u(d){var x=this,w=null,v=y.p,u=A.fS(w,A.bd(A.x(A.a([A.bZ(!0,w,!1,x.e,E.Qm,!0,w,!1,w,w,w,C.aw,w,1,w,!1,w,w,w,w,w,!1,w,w,C.G,C.J,w,x.gd6z()),C.n,A.bZ(!0,w,!1,x.f,E.r6,!0,w,!1,w,w,w,w,w,1,w,!1,w,w,w,w,w,!1,w,w,C.G,C.J,w,w),C.n,A.bZ(!0,w,!1,x.r,E.wg,!0,w,!1,w,w,w,w,w,1,w,!1,w,w,w,w,w,!1,w,w,C.G,C.J,w,w),C.n,A.bZ(!0,w,!1,x.w,D.Qn,!0,w,!1,w,w,w,w,w,4,2,!1,w,w,w,w,w,!1,w,w,C.G,C.J,w,w)],v),C.l,w,C.e,C.F,0,C.k),w,C.w,w,w,w,w,w,C.A),x.d)
-return A.be(A.a([A.aK(P.bG,w,w,w,new B.cmg(d),w,w),A.cX(D.aaK,w,x.gbsQ(),w)],v),w,new A.ah(520,w,u,w),w,w,!1,w,D.aaC)}}
+return A.be(A.a([A.aK(P.bG,w,w,w,new B.cmg(d),w,w),A.cX(D.aaK,w,x.gbsP(),w)],v),w,new A.ah(520,w,u,w),w,w,!1,w,D.aaC)}}
 B.Jj.prototype={
 R(){return new B.aoI(E.re,E.ov,C.wT)}}
 B.aoI.prototype={
@@ -975,7 +975,7 @@ x=3
 return A.c(u.oa(),$async$ajV)
 case 3:case 1:return A.j(v,w)}})
 return A.k($async$ajV,w)},
-u(d){var x,w,v,u,t,s,r,q,p=this,o=null,n=A.t(d),m=y.p,l=A.lA(A.a([A.aZ(o,o,o,C.bh,o,o,p.Q?o:p.gbsP(),o,o,o,"\u5237\u65b0",o)],m),o,!0,o,o,o,o,o,o,o,o,o,o,D.bGE,o,o),k=p.gbsP(),j=A.a([],m)
+u(d){var x,w,v,u,t,s,r,q,p=this,o=null,n=A.t(d),m=y.p,l=A.lA(A.a([A.aZ(o,o,o,C.bh,o,o,p.Q?o:p.gbsO(),o,o,o,"\u5237\u65b0",o)],m),o,!0,o,o,o,o,o,o,o,o,o,o,D.bGE,o,o),k=p.gbsO(),j=A.a([],m)
 if(p.gai9()){x=n.ax
 w=x.b
 v=w.C(0.32)
@@ -1247,11 +1247,11 @@ $S:0}
 B.d8i.prototype={
 $0(){return this.a.db=this.b},
 $S:0};(function installTearOffs(){var x=a._instance_0u,w=a._instance_1u
-x(B.ak9.prototype,"gbsQ","bsR",1)
+x(B.ak9.prototype,"gbsP","bsQ",1)
 var v
-x(v=B.ahM.prototype,"gbsQ","bsR",1)
+x(v=B.ahM.prototype,"gbsP","bsQ",1)
 w(v,"gd6z","d6A",2)
-x(v=B.aoI.prototype,"gbsP","oa",0)
+x(v=B.aoI.prototype,"gbsO","oa",0)
 x(v,"gcps","Rx",0)
 x(v,"gcU3","Il",0)
 x(v,"gcPn","b8F",0)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
@@ -1297,4 +1297,4 @@ D.bWH=new B.Tc(D.aHm,"\u7fa4\u4e3b\u529f\u80fd\u5df2\u505c\u7528","\u6b64\u5e33\
 D.aHX=new A.Z(62485,"MaterialIcons",!1)
 D.adf=new B.Tc(D.aHX,"\u66ab\u6642\u7121\u6cd5\u53d6\u5f97\u7fa4\u4e3b\u72c0\u614b","\u76ee\u524d\u7121\u6cd5\u78ba\u8a8d TG \u7fa4\u4e3b\u958b\u901a\u72c0\u614b\uff0c\u8acb\u7a0d\u5f8c\u91cd\u8a66\u3002","\u91cd\u8a66",C.hs,!0)
 D.bWI=new B.Tc(A2.jj,"\u5c1a\u672a\u958b\u901a\u7fa4\u4e3b\u529f\u80fd","\u63d0\u4ea4 TG \u7fa4\u8cc7\u6599\uff0c\u5be9\u6838\u901a\u904e\u5f8c\u5373\u53ef\u67e5\u770b\u7fa4\u7d44\u6536\u76ca\u8207\u5206\u6f64\u6d41\u6c34\u3002",null,null,!1)})()};
-(a=>{a["sFca++ZqFfafjz0d4Nmf/Hz5DB0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["oyA5Ggh7oRe+O04qucEnqGjT0nw="]=a.current})($__dart_deferred_initializers__);

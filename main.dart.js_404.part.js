@@ -267,7 +267,7 @@ x=u}for(;;)switch(x){case 0:u=3
 x=6
 return A.c(r.uj(),$async$QO)
 case 6:if(r.d||d.length>120)throw A.o(C.t)
-q=e.bi_(r.b.e,"add-passkey")
+q=e.bhZ(r.b.e,"add-passkey")
 n=r.d=!0
 m=new A.iU()
 $.j3()
@@ -296,12 +296,12 @@ break
 case 5:case 1:return A.j(v,w)
 case 2:return A.i(t.at(-1),w)}})
 return A.k($async$QO,w)},
-bhV(d,e){return this.dxB(d,e)},
+bhU(d,e){return this.dxB(d,e)},
 dxB(d,e){var x=0,w=A.l(y.S),v,u=2,t=[],s=[],r=this,q,p,o,n
-var $async$bhV=A.h(function(f,g){if(f===1){t.push(g)
+var $async$bhU=A.h(function(f,g){if(f===1){t.push(g)
 x=u}for(;;)switch(x){case 0:u=3
 x=6
-return A.c(r.uj(),$async$bhV)
+return A.c(r.uj(),$async$bhU)
 case 6:if(r.d||d.a==null)throw A.o(C.t)
 p=d.a
 o=p==null?"add-passkey":"remove-passkey"
@@ -324,7 +324,7 @@ x=s.pop()
 break
 case 5:case 1:return A.j(v,w)
 case 2:return A.i(t.at(-1),w)}})
-return A.k($async$bhV,w)},
+return A.k($async$bhU,w)},
 C8(d,e,f,g){return this.cRe(d,e,f,g)},
 cRe(d,e,f,g){var x=0,w=A.l(y.S),v,u=2,t=[],s=this,r,q,p,o
 var $async$C8=A.h(function(h,i){if(h===1){t.push(i)
@@ -421,17 +421,17 @@ return x}}
 B.a06.prototype={
 T(){return"WebSessionPasswordResult."+this.b}}
 B.c56.prototype={
-btL(){return y.e.a(this.a.c).b.a3B(this.b,new B.c57(),this.c)},
+btK(){return y.e.a(this.a.c).b.a3B(this.b,new B.c57(),this.c)},
 H2(d,e,f){return this.cg1(d,e,f)},
 cg1(d,e,f){var x=0,w=A.l(y.F),v,u=2,t=[],s=[],r=this,q,p,o,n,m,l,k
 var $async$H2=A.h(function(g,h){if(g===1){t.push(h)
 x=u}for(;;)switch(x){case 0:u=3
 x=6
-return A.c(r.btL(),$async$H2)
+return A.c(r.btK(),$async$H2)
 case 6:if(!r.d){m=e.length
 m=m<8||m>128}else m=!0
 if(m)throw A.o(C.es)
-q=f.bi_(r.b.e,"change-password")
+q=f.bhZ(r.b.e,"change-password")
 r.d=!0
 u=8
 m=y.N
@@ -439,7 +439,7 @@ x=11
 return A.c(r.a.Z("/auth/password/confirmed","POST",A.a([],y.U),A.W(["oldPassword",d,"newPassword",e,"confirmNewPassword",e],m,m),A.W(["X-Agora-Recent-Auth",q],m,m),A.q(m,m),"application/json").fZ(E.jg),$async$H2)
 case 11:p=h
 x=12
-return A.c(r.btL(),$async$H2)
+return A.c(r.btK(),$async$H2)
 case 12:o=null
 n=p.b
 A:{if(200===n){o=D.ac2
@@ -456,7 +456,7 @@ break
 case 8:u=7
 k=t.pop()
 x=13
-return A.c(r.btL(),$async$H2)
+return A.c(r.btK(),$async$H2)
 case 13:v=D.ac4
 s=[1]
 x=4
@@ -498,9 +498,9 @@ gUB(){var x=this.d
 return x===$?this.d=this.a.c:x},
 galj(){var x=this.e
 return x===$?this.e=this.a.d:x},
-gbtK(){var x=this
+gbtJ(){var x=this
 return x.c!=null&&!x.y&&x.gUB().dN(x.galj())},
-guk(){if(this.gbtK()){var x=this.c
+guk(){if(this.gbtJ()){var x=this.c
 x.toString
 x=A.dy(x,null,y.X)
 x=x==null?null:x.gX()
@@ -546,7 +546,7 @@ x=5
 break
 case 3:s=[2]
 case 5:u=2
-if(r.gbtK()&&J.p(o,r.Q))r.p(new B.cHa(r))
+if(r.gbtJ()&&J.p(o,r.Q))r.p(new B.cHa(r))
 x=s.pop()
 break
 case 6:case 1:return A.j(v,w)
@@ -612,7 +612,7 @@ case 17:k=a4
 x=12
 break
 case 13:x=18
-return A.c(p.bhV(a1,o),$async$rg)
+return A.c(p.bhU(a1,o),$async$rg)
 case 18:k=a4
 case 12:if(r.c==null||!r.guk()){s=[1]
 x=5
@@ -652,7 +652,7 @@ case 2:return A.i(t.at(-1),w)}})
 return A.k($async$rg,w)},
 u(d){var x,w,v,u,t,s,r,q,p=this,o=null,n=A.f(d,C.c,y.J)
 n.toString
-if(!p.gbtK())return A.d(n.gr4(),o,o,o,o,o,o,o,o,o)
+if(!p.gbtJ())return A.d(n.gr4(),o,o,o,o,o,o,o,o,o)
 x=p.a.r
 x=x==null?o:x.gqF()
 w=x===!0
@@ -1295,4 +1295,4 @@ D.ac2=new B.a06(0,"changed")
 D.ac3=new B.a06(1,"rejected")
 D.ac4=new B.a06(2,"unconfirmed")
 D.bVm=new B.SI(null)})()};
-(a=>{a["JWR94Uf8Iyi6pErKjZWxCzrwoQg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["kZCZMbp2zMiA/B1Nkvro8464WY4="]=a.current})($__dart_deferred_initializers__);

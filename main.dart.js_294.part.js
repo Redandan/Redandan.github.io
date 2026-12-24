@@ -185,7 +185,7 @@ s=A.K(8)
 q=u.to
 if(q==null){q=u.E
 if(q==null)q=u.k3}q=A.aX(q.C(0.7),B.u,1)
-u=p?n:r.bw1(u.k3,"monospace")
+u=p?n:r.bw0(u.k3,"monospace")
 v.push(new A.cI(new A.a1(t,n,q,s,n,n,B.r),B.aB,new A.L(B.cl,A.G(A.a([A.Y(P.p6(this.c,n,u,n),1,n),B.B,A.aZ(n,n,n,D.aJ1,n,n,this.e,n,n,n,l.gasR(),n)],w),B.l,n,B.e,B.h,0,n,n),n),n))
 return E.bS(n,n,A.x(v,B.m,n,B.e,B.h,0,B.k),n,F.ai,n,B.b0,!1,n)}}
 C.aU1.prototype={
@@ -314,4 +314,4 @@ D.b9i=new C.aDZ("McpToolsCatalogRoute",null,B.ad,B.ad,null,"")
 D.bTZ=new C.aU1(null)
 D.bVZ=new C.b09(null)
 D.bW9=new C.b0h(null)})()};
-(a=>{a["O7IS2OrmuOYoqmmaWzXjO4vMDAc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["p6MpMOhdozSFc8SFN+Kg/HeYvw4="]=a.current})($__dart_deferred_initializers__);

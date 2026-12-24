@@ -353,7 +353,7 @@ D=c[395]
 L=c[171]
 G=c[398]
 B.c1u.prototype={
-bl9(d){this.d=d
+bl8(d){this.d=d
 if(d==null)return
 this.a.m(C.i,"\ud83c\udfa4 [WebRTC] Starting audio level monitoring...",null,null)
 this.cR_()},
@@ -519,9 +519,9 @@ s=J.aB(n,p)
 if(s==null)s="audio"
 s=A.W(["callId",v,"fromUserId",u,"toUserId",t,"callType",s,"timestamp",J.aB(n,o)],y.N,y.z)
 if(m.gdL()){v=m.Q
-if(v!=null)v.bkZ(s)}m.kP("incoming")}}}
+if(v!=null)v.bkY(s)}m.kP("incoming")}}}
 B.bt4.prototype={
-bkZ(d){var x,w,v,u=this
+bkY(d){var x,w,v,u=this
 if(!u.e.$0()||u.w)return
 x=++u.r
 w=u.bOd()
@@ -545,7 +545,7 @@ f.a="User "+A.b(d)
 f.b=null
 u=4
 r=$.ap().$1$0(y.U)
-k=r.bye(s.d,e)
+k=r.byd(s.d,e)
 q=k
 x=7
 return A.c(s.b.mq(),$async$ahM)
@@ -650,7 +650,7 @@ i.a="User "+A.b(q)
 i.b=null
 u=8
 p=$.ap().$1$0(y.U)
-h=p.bye(s.d,d)
+h=p.byd(s.d,d)
 o=h
 x=11
 return A.c(s.b.mq(),$async$Td)
@@ -712,7 +712,7 @@ if(n!=null)for(u=J.b2(n),t=y.P,s=y.N,r=y.z;u.F();){q=u.gP()
 if(t.b(q))o.push(A.W(["urls",A.bu(q.i(0,"urls")),"username",A.b7(q.i(0,"username")),"credential",A.b7(q.i(0,"credential"))],s,r))}u=A.eE(d.i(0,"iceCandidatePoolSize"))
 p=A.W(["iceServers",o,"iceCandidatePoolSize",u==null?10:u,"bundlePolicy","max-bundle","rtcpMuxPolicy","require","iceTransportPolicy","all"],y.N,y.z)
 x=3
-return A.c($.dAI().bwr(p,null),$async$be6)
+return A.c($.dAI().bwq(p,null),$async$be6)
 case 3:v=f
 x=1
 break
@@ -763,7 +763,7 @@ x=7
 return A.c(new B.bz_().a4e(r),$async$ba8)
 case 7:q=a0
 m.m(C.i,"\u2705 [WebRTC] Web media obtained successfully",null,null)
-p=q.bk0()
+p=q.bk_()
 if(J.aI(p)!==0){m.m(C.i,"\ud83d\udcf9 [WebRTC] Video track found: "+A.b(J.me(p).d.label),null,null)
 m.m(C.i,"\ud83d\udcf9 [WebRTC] Video track enabled: "+A.b(J.me(p).d.enabled),null,null)}else m.m(C.i,"\ud83d\udcf9 [WebRTC] No video tracks found in stream (audio-only call)",null,null)
 o=q.xK()
@@ -790,13 +790,13 @@ case 6:case 1:return A.j(v,w)
 case 2:return A.i(t.at(-1),w)}})
 return A.k($async$ba8,w)}}
 B.c1K.prototype={
-bh7(d){return this.duM(d)},
+bh6(d){return this.duM(d)},
 duM(d){var x=0,w=A.l(y.y),v,u=2,t=[],s=this,r,q,p,o
-var $async$bh7=A.h(function(e,f){if(e===1){t.push(f)
+var $async$bh6=A.h(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:u=4
 s.a.m(C.i,"\ud83d\udd10 [WebRTC] Pre-checking permissions (video: "+d+")...",null,null)
 x=7
-return A.c(s.bnb(d),$async$bh7)
+return A.c(s.bna(d),$async$bh6)
 case 7:q=f
 v=q
 x=1
@@ -817,10 +817,10 @@ case 3:x=2
 break
 case 6:case 1:return A.j(v,w)
 case 2:return A.i(t.at(-1),w)}})
-return A.k($async$bh7,w)},
-bnb(d){return this.cve(d)},
+return A.k($async$bh6,w)},
+bna(d){return this.cve(d)},
 cve(d){var x=0,w=A.l(y.y),v,u=this,t,s,r
-var $async$bnb=A.h(function(e,f){if(e===1)return A.i(f,w)
+var $async$bna=A.h(function(e,f){if(e===1)return A.i(f,w)
 for(;;)switch(x){case 0:try{s=u.a
 s.m(C.i,"\ud83c\udf10 [WebRTC] Checking Web platform permissions...",null,null)
 s.m(C.i,"\ud83d\udd14 [WebRTC] Web platform: Skipping permission pre-check",null,null)
@@ -832,7 +832,7 @@ u.a.m(C.q,"\u26a0\ufe0f [WebRTC] Web platform permissions not available: "+A.b(t
 v=!1
 x=1
 break}case 1:return A.j(v,w)}})
-return A.k($async$bnb,w)}}
+return A.k($async$bna,w)}}
 B.bRF.prototype={
 bYG(d,e){var x,w,v,u,t=null
 if(d!==409&&d!==426)return t
@@ -1138,14 +1138,14 @@ break
 case 6:case 1:return A.j(v,w)
 case 2:return A.i(t.at(-1),w)}})
 return A.k($async$yR,w)},
-bk1(){var x=0,w=A.l(y.P),v,u
-var $async$bk1=A.h(function(d,e){if(d===1)return A.i(e,w)
+bk0(){var x=0,w=A.l(y.P),v,u
+var $async$bk0=A.h(function(d,e){if(d===1)return A.i(e,w)
 for(;;)switch(x){case 0:u=y.N
 v=A.W(["iceServers",A.a([A.W(["urls","stun:stun.l.google.com:19302"],u,u),A.W(["urls","stun:stun1.l.google.com:19302"],u,u),A.W(["urls","stun:stun2.l.google.com:19302"],u,u),A.W(["urls","stun:stun3.l.google.com:19302"],u,u),A.W(["urls","stun:stun4.l.google.com:19302"],u,u),A.W(["urls","stun:stun.ekiga.net"],u,u),A.W(["urls","stun:stun.ideasip.com"],u,u),A.W(["urls","stun:stun.schlund.de"],u,u),A.W(["urls","stun:stun.stunprotocol.org:3478"],u,u),A.W(["urls","stun:stun.voiparound.com"],u,u),A.W(["urls","stun:stun.voipbuster.com"],u,u),A.W(["urls","stun:stun.voipstunt.com"],u,u),A.W(["urls","stun:stun.counterpath.com"],u,u),A.W(["urls","stun:stun.1und1.de"],u,u),A.W(["urls","stun:stun.gmx.net"],u,u),A.W(["urls","stun:stun.callwithus.com"],u,u),A.W(["urls","stun:stun.counterpath.net"],u,u),A.W(["urls","stun:stun.internetcalls.com"],u,u)],y.m),"iceCandidatePoolSize",10,"bundlePolicy","max-bundle","rtcpMuxPolicy","require","iceTransportPolicy","all","iceCandidateTimeout",30],u,y.z)
 x=1
 break
 case 1:return A.j(v,w)}})
-return A.k($async$bk1,w)},
+return A.k($async$bk0,w)},
 b54(d,e){return this.cfh(d,e)},
 cfh(d,e){var x=0,w=A.l(y.y),v,u=this,t,s,r,q
 var $async$b54=A.h(function(f,g){if(f===1)return A.i(g,w)
@@ -1155,7 +1155,7 @@ q=r.as?r.d:null
 x=(q==null?null:q.c)==null?3:4
 break
 case 3:x=5
-return A.c(r.biv(),$async$b54)
+return A.c(r.biu(),$async$b54)
 case 5:if(g==null||!s.$0()){v=!1
 x=1
 break}case 4:if(!u.gdL()||u.cx||u.db||u.fr!=null||d===u.dy||A.bD(d,null)==null){v=!1
@@ -1175,7 +1175,7 @@ w4(d,e){return this.cWu(d,e)},
 cWu(d,e){var x=0,w=A.l(y.y),v,u=this,t,s,r,q,p,o,n
 var $async$w4=A.h(function(f,g){if(f===1)return A.i(g,w)
 for(;;)switch(x){case 0:x=3
-return A.c(u.bk1(),$async$w4)
+return A.c(u.bk0(),$async$w4)
 case 3:n=g
 if(!d.$0()){v=!1
 x=1
@@ -1209,7 +1209,7 @@ break}o=t[p]
 if(!d.$0()){v=!1
 x=1
 break}x=15
-return A.c(s.bue(o,r),$async$w4)
+return A.c(s.bud(o,r),$async$w4)
 case 15:case 13:t.length===q||(0,A.a8)(t),++p
 x=12
 break
@@ -1344,7 +1344,7 @@ gdoS(){var x=this.xr
 return new A.q3(new A.eu(x,A.z(x).k("eu<1>")),y.Z)},
 gdw9(){var x=this.y1
 return new A.q3(new A.eu(x,A.z(x).k("eu<1>")),y._)},
-gbhz(){return this.gdL()?this.id:null},
+gbhy(){return this.gdL()?this.id:null},
 gdiW(){return this.gdL()?this.dy:null},
 gdiV(){return this.gdL()?this.fr:null},
 gdy1(){return this.gdL()?this.fx:null},
@@ -1355,9 +1355,9 @@ B.LW.prototype={
 l(d){return this.a?"CALL_PEER_UPGRADE_REQUIRED":"CALL_PROTOCOL_UPGRADE_REQUIRED"},
 $ibG:1}
 B.bJ6.prototype={
-bwr(d,e){return this.diA(d,e)},
+bwq(d,e){return this.diA(d,e)},
 diA(d,e){var x=0,w=A.l(y.A),v,u,t,s,r,q
-var $async$bwr=A.h(function(f,g){if(f===1)return A.i(g,w)
+var $async$bwq=A.h(function(f,g){if(f===1)return A.i(g,w)
 for(;;)switch(x){case 0:t=y.z
 s=y.N
 r=A.W(["mandatory",A.q(t,t),"optional",A.a([A.W(["DtlsSrtpKeyAgreement",!0],s,y.y)],y.s)],s,y.K)
@@ -1370,18 +1370,18 @@ v=B.e8o(C.JS.gbez().de(new A.j9(t)),u)
 x=1
 break
 case 1:return A.j(v,w)}})
-return A.k($async$bwr,w)}}
+return A.k($async$bwq,w)}}
 B.yI.prototype={
 xK(){var x=A.a([],y.Q),w=this.e.getAudioTracks()
 w=y.l.b(w)?w:new A.d2(w,A.P(w).k("d2<1,bW>"))
 J.mF(w,new B.bzb(x))
 return x},
-bk0(){var x=A.a([],y.Q),w=this.e.getVideoTracks()
+bk_(){var x=A.a([],y.Q),w=this.e.getVideoTracks()
 w=y.l.b(w)?w:new A.d2(w,A.P(w).k("d2<1,bW>"))
 J.mF(w,new B.bzc(x))
 return x},
 bEo(){var x=A.N(this.xK(),y.G)
-C.d.A(x,this.bk0())
+C.d.A(x,this.bk_())
 return x}}
 B.aE_.prototype={
 cmH(d){var x=this,w=x.d
@@ -1520,9 +1520,9 @@ x=1
 break
 case 1:return A.j(v,w)}})
 return A.k($async$aA,w)},
-bue(d,e){return this.dc5(d,e)},
+bud(d,e){return this.dc5(d,e)},
 dc5(d,e){var x=0,w=A.l(y.j),v,u=this,t
-var $async$bue=A.h(function(f,g){if(f===1)return A.i(g,w)
+var $async$bud=A.h(function(f,g){if(f===1)return A.i(g,w)
 for(;;)switch(x){case 0:t=u.at
 t===$&&A.e()
 t.addTrack(d.d,e.e)
@@ -1530,7 +1530,7 @@ v=new B.aH2()
 x=1
 break
 case 1:return A.j(v,w)}})
-return A.k($async$bue,w)}}
+return A.k($async$bud,w)}}
 B.aH2.prototype={}
 B.dwk.prototype={}
 B.I2.prototype={
@@ -1747,7 +1747,7 @@ j===$&&A.e()
 i=s.b
 h=i==="video"
 x=7
-return A.c(j.bh7(h),$async$$0)
+return A.c(j.bh6(h),$async$$0)
 case 7:r=e
 j=s.c
 if(!j.$0()){v=!1
@@ -1934,7 +1934,7 @@ w=C.d.gV(d.b)
 x.id=w
 x.y1.G(0,new A.jd(w,v,y.b))
 v=x.as
-if(v!=null)v.bl9(x.id)},
+if(v!=null)v.bl8(x.id)},
 $S:z+4}
 B.c22.prototype={
 $1(d){var x,w=this.b
@@ -2178,4 +2178,4 @@ D.brD=new A.bV(D.bb6,4,y.M)
 D.bCt=new A.ac(!0,null,null,null,null,null,24,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"ez4","dAI",()=>new B.bJ6())
 x($,"ewt","dAv",()=>C.b.t(A.aM(A.aM(A.aM(A.Ah(),"window"),"navigator"),"userAgent"),"Firefox"))})()};
-(a=>{a["At6kYhy54EYtDW87i82gYwoFwuc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["QRadFK0X1bYDf54pjQp4vNNcW/w="]=a.current})($__dart_deferred_initializers__);

@@ -735,7 +735,7 @@ u(d){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f="TRON (TRC20)"
 if(h.c!=null){x=h.eH$
 x===$&&B.e()
 x=x.gX()}else x=!1
-if(!x)return h.bhS()
+if(!x)return h.bhR()
 w=B.t(d)
 x=w.ax
 v=x.k2
@@ -894,16 +894,16 @@ x.toString
 return x},
 bQt(d,e,f){var x,w=this
 w.cZh()
-w.bsc(0,0)
+w.bsb(0,0)
 x=w.a-7
-w.bsc(x,0)
-w.bsc(0,x)
+w.bsb(x,0)
+w.bsb(0,x)
 w.d23()
 w.d24()
 w.d25(d,f)
 if(w.b>=7)w.d26(f)
 w.cQf(e,d)},
-bsc(d,e){var x,w,v,u,t,s,r,q,p,o,n,m,l,k
+bsb(d,e){var x,w,v,u,t,s,r,q,p,o,n,m,l,k
 for(x=this.e,w=this.a,v=-1;v<=7;++v){u=d+v
 if(u<=-1||w<=u)continue
 for(t=0<=v,s=v<=6,r=v!==0,q=v===6,p=2<=v,o=v<=4,n=-1;n<=7;++n){m=e+n
@@ -1020,9 +1020,9 @@ t=v.d=D.j.vg((x-u)/w*2)/2
 s=t*w+u
 v.e=s
 s=v.f=(x-s)/2
-a3.bob(A.Cu,a4,v)
-a3.bob(A.Cv,a4,v)
-a3.bob(A.NB,a4,v)
+a3.boa(A.Cu,a4,v)
+a3.boa(A.Cv,a4,v)
+a3.boa(A.NB,a4,v)
 r=a3.as.dms(A.y5)
 r.toString
 r.r=D.P.gB()
@@ -1080,7 +1080,7 @@ if(w>=f)return!1
 x=this.y
 x===$&&B.e()
 return x.k5(e,w)},
-bob(d,e,f){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j=f.d
+boa(d,e,f){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j=f.d
 j===$&&B.e()
 x=7*j+6*f.c-j
 w=j/2
@@ -1553,4 +1553,4 @@ A.bEZ=new B.bk("USDT \xb7 TRON (TRC20)",null,null,null,null,null,null,null,null,
 A.bTE=new C.aT8(null)})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"eDG","b6v",()=>C.ej3())
 x($,"eCO","b6r",()=>C.ej2())})()};
-(a=>{a["2i6HhQgSoYlh4LhPMofbwpRsP10="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["c29R0S7FJa3QqjFbGiQjSXLB3z0="]=a.current})($__dart_deferred_initializers__);

@@ -416,7 +416,7 @@ if(!t||e.b!==d.e){w=1
 break}d.p(new B.dgS(d,e))
 t=d.c
 t.toString
-A.Bt(t).bhK(A.kv(!0,null,!0,!0,null,null,!1))
+A.Bt(t).bhJ(A.kv(!0,null,!0,!0,null,null,!1))
 case 1:return A.j(u,v)}})
 return A.k($async$dyy,v)},
 dOi(d){var w
@@ -764,7 +764,7 @@ break}e=A.U4(a1.gjW())
 e=e==null?null:e.gay1()
 e=A.bH(e==null?"Current user information does not exist":e)
 throw A.o(e)}o=new A.Fm(p,q)
-a1.as.bgc()
+a1.as.bgb()
 w=14
 return A.c(B.arh(a1,o),$async$Tn)
 case 14:n=a3
@@ -1049,7 +1049,7 @@ k=a2
 d=l.w
 d.toString
 j=new A.Fm(k,d)
-a6.as.bgc()
+a6.as.bgb()
 w=35
 return A.c(B.arh(a6,j),$async$Ea)
 case 35:i=a8
@@ -1318,9 +1318,9 @@ _.x1=null
 _.x2=!1
 _.cv$=o
 _.Lf$=p
-_.by_$=q
+_.bxZ$=q
 _.beU$=r
-_.by0$=s
+_.by_$=s
 _.c=_.a=null},
 clh:function clh(){},
 cli:function cli(d,e){this.a=d
@@ -1876,7 +1876,7 @@ case 6:case 1:return A.j(u,v)
 case 2:return A.i(s.at(-1),v)}})
 return A.k($async$nM,v)},
 dyv(d){var w=A.dy(d,null,x.X)
-if(w!=null)this.by_$.G(0,w)},
+if(w!=null)this.bxZ$.G(0,w)},
 c02(d){var w,v
 if(this.c!=null){w=this.cv$
 w===$&&A.e()
@@ -1886,7 +1886,7 @@ if(w)if(d.e!=null){w=A.dy(d,null,x.X)
 w=(w==null?null:w.gX())===!0}else w=v
 else w=v
 return w},
-b6p(d){var w=this,v=w.by_$,u=A.N(v,A.z(v).c),t=w.Lf$
+b6p(d){var w=this,v=w.bxZ$,u=A.N(v,A.z(v).c),t=w.Lf$
 v.a0(0)
 if(d&&w.gc6f()&&w.Lf$!=null){v=w.Lf$
 v.toString
@@ -2143,7 +2143,7 @@ if(u!=null)u.a5()
 u=v.ch
 u===$&&A.e()
 u.q()},
-bvp(){var w=this
+bvo(){var w=this
 w.bTv()
 w.to=A.a([],x.t)
 w.e=w.x1=null
@@ -2314,7 +2314,7 @@ caM(d){return this.$1(this.$ti.k("Sl.1").a(d.f))}}
 B.Bj.prototype={
 $1(d){var w=this
 return w.a.$7$allTransitiveDependencies$argument$debugGetCreateSourceHash$dependencies$from$name(new B.bnE(w,d),w.e,d,w.f,w.d,w,w.c)},
-gbx2(){return this.d}}
+gbx1(){return this.d}}
 B.aje.prototype={}
 B.a7K.prototype={}
 var z=a.updateTypes(["~()","Gn(H)","~(a7b)","~(H)","AK(H)","~(qh)","vG<0^>(0^/(oZ<0^>){allTransitiveDependencies!a4<hO>?,argument:A?,debugGetCreateSourceHash!m()?,dependencies!a4<hO>?,from:tN<A?>?,name!m?})<A?>"])
@@ -2429,11 +2429,11 @@ $1(d){var w,v,u,t,s,r,q,p,o,n,m,l=this
 for(w=l.b,v=w.length,u=l.c,t=l.d,s=l.a,r=x.Q,q=0;q<w.length;w.length===v||(0,A.a8)(w),++q){p=w[q]
 o=p.b
 if(o!=null&&o.c!=null&&p.ghI())if(!p.gnH())o.kZ(p)
-else if(u&&p===t&&p.gX()&&s.c!=null&&s.beU$&&!s.by0$){n=s.c
+else if(u&&p===t&&p.gX()&&s.c!=null&&s.beU$&&!s.by_$){n=s.c
 n.toString
 n=A.bp(n,!1)
 m=n==null?null:n.f
-if(m!=null){s.by0$=!0
+if(m!=null){s.by_$=!0
 n=A.a([A.pf(null)],r)
 m.ahv(C.d.gV(n)).ba6(n,null,!0)}}}},
 $S:2}
@@ -2664,7 +2664,7 @@ $3(d,e,f){var w,v,u,t,s,r,q,p=this,o=null,n=B.dtT(e.iM($.dYt(),x.D),x.h),m=n==nu
 n=x.J
 u=A.f(d,C.c,n).gEg()
 try{w=$.ap().$1$0(x.A)
-l=w.gbwG()}catch(t){v=A.u(t)
+l=w.gbwF()}catch(t){v=A.u(t)
 $.dt_().m(C.q,"\u5f9e AvatarProvider \u7372\u53d6\u982d\u50cf\u5931\u6557: "+A.b(v),o,o)}if(l==null&&p.a.x.cx!=null)l=p.a.x.cx.x
 if(l==null&&m!=null){s=m.i(0,"avatar")
 l=s==null?o:J.ar(s)
@@ -2837,7 +2837,7 @@ break
 case 8:if(!o.$0()||d.a==null){w=1
 break}if(d.a.b!==a0.e){h=A.aA("CHAT_SESSION_OWNER_MISMATCH")
 throw A.o(h)}a0.p(new B.dgB(d,a0,n))
-a0.as.bge()
+a0.as.bgd()
 w=10
 return A.c(B.dyv(a0),$async$$0)
 case 10:if(o.$0())B.dyz(a0)
@@ -3162,7 +3162,7 @@ $1(d){if(this.a.$0())this.b.cy.m(C.q,"Chat event stream failed: "+A.b(d),null,nu
 $S:39}
 B.dhb.prototype={
 $0(){var w=this.a
-w.w.bhJ(new B.dhc(w),this.b)},
+w.w.bhI(new B.dhc(w),this.b)},
 $S:0}
 B.dhc.prototype={
 $0(){return B.eiE(this.a)},
@@ -3209,7 +3209,7 @@ if(!(t===v&&r.c===u))s=t===u&&r.c===v
 else s=!0
 if(!s)return
 if(C.d.cS(w.to,new B.dgV(r)))return
-w.as.bge()
+w.as.bgd()
 w.p(new B.dgW(w,r))
 if(t!==w.e){t=w.c
 t.toString
@@ -3298,7 +3298,7 @@ l===$&&A.e()
 l=l.gX()&&A.c1(x.F.a($.aq.i(0,$.cb())))}else l=!1
 if(!l){w=1
 break}w=9
-return A.c(q.byW(J.ar(m.e)),$async$$0)
+return A.c(q.byV(J.ar(m.e)),$async$$0)
 case 9:p=e
 if(m.c!=null){l=m.cv$
 l===$&&A.e()
@@ -3347,7 +3347,7 @@ w=5
 break}w=!o.gbfN()?8:9
 break
 case 8:w=10
-return A.c(o.byW(J.ar(a0.e)),$async$$0)
+return A.c(o.byV(J.ar(a0.e)),$async$$0)
 case 10:n=a3
 if(a0.c!=null){h=a0.cv$
 h===$&&A.e()
@@ -3636,7 +3636,7 @@ var t
 v(t=B.UI.prototype,"gxz","dyv",3)
 w(t,"gbag","cZJ",0)
 v(t=B.ahF.prototype,"gcv_","l5",5)
-w(t,"gc0k","bvp",0)
+w(t,"gc0k","bvo",0)
 u(B,"eqi",1,function(){return{allTransitiveDependencies:C.j6,argument:null,debugGetCreateSourceHash:C.j6,dependencies:C.j6,from:null,name:C.j6}},["$1$7$allTransitiveDependencies$argument$debugGetCreateSourceHash$dependencies$from$name","$7$allTransitiveDependencies$argument$debugGetCreateSourceHash$dependencies$from$name","$7$allTransitiveDependencies$argument$debugGetCreateSourceHash$dependencies$from$name"],["dv0",function(d,e,f,g,h,i,j){return B.dv0(d,e,f,g,h,i,j,x.z)},function(d,e,f,g,h,i,j){return B.dv0(d,e,f,g,h,i,j,x.z)}],6,1)})();(function inheritance(){var w=a.mixinHard,v=a.mixin,u=a.inheritMany,t=a.inherit
 u(A.A,[B.bSQ,B.bSR,B.bZg,B.bf_,B.tw,B.UI,B.a7b,B.anJ,B.a4Y,B.auu,B.bpW,B.tN,B.Sl])
 u(A.bT,[B.bZh,B.bf0,B.czq,B.czu,B.bf4,B.dmj,B.dml,B.dm7,B.dmn,B.dma,B.dme,B.dmc,B.dpO,B.dpP,B.dpL,B.dpM,B.dpV,B.dpW,B.dpT,B.dpR,B.ckF,B.bf7,B.bfe,B.bfa,B.bf9,B.bfd,B.bfc,B.bfb,B.dgS,B.dg5,B.dgI,B.dgH,B.dg9,B.dg8,B.dgx,B.dgu,B.dgw,B.dgs,B.dgr,B.dgD,B.dgE,B.dgB,B.dgC,B.dgd,B.dge,B.dga,B.dgb,B.dgc,B.dgm,B.dgn,B.dgi,B.dgk,B.dgl,B.dgN,B.dgJ,B.dgK,B.dgL,B.dgM,B.dha,B.dhe,B.dhb,B.dhc,B.dgX,B.dgY,B.dgT,B.dgW,B.dgU,B.dhi,B.dhn,B.dhk,B.dhl,B.dhm,B.dgg,B.dgR,B.dgO,B.dgQ,B.clg,B.clG,B.clH,B.clr,B.clq,B.clp,B.clo,B.clk,B.cln,B.clj,B.clE,B.clF,B.clu,B.clv,B.clw,B.clx,B.cMW,B.cMX,B.cMZ,B.cN0,B.cMY])
@@ -3698,4 +3698,4 @@ w($,"eF3","dYt",()=>L.dv_(new B.dmL(),x.h))
 w($,"eEX","dYr",()=>{var v=x.N
 return D.ak3.$2$1(new B.dmq(),v,v)})
 w($,"evQ","dt_",()=>A.b4("ChatMessageList"))})()};
-(a=>{a["fpEjL5NDVC5EE8hTYvz3Ujvc+Qg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["4knJzK5WjSVls4eFKu/Za7PjQM0="]=a.current})($__dart_deferred_initializers__);

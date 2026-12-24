@@ -106,7 +106,7 @@ switch(d){case"NEW_MESSAGE":w.r.m(C.i,"New message event received",v,v)
 w.rp()
 x=w.c
 x.toString
-w.bs2(A.f(x,C.c,y.F).ga78(),u)
+w.bs1(A.f(x,C.c,y.F).ga78(),u)
 break
 case"MESSAGE_READ":w.r.m(C.i,"Message read event received",v,v)
 w.rp()
@@ -118,15 +118,15 @@ case"SYSTEM_NOTIFICATION":w.r.m(C.i,"System notification event received",v,v)
 w.rp()
 x=w.c
 x.toString
-w.bs2(A.f(x,C.c,y.F).gRl(),u)
+w.bs1(A.f(x,C.c,y.F).gRl(),u)
 break
 case"NOTIFICATION":w.r.m(C.i,"Notification event received",v,v)
 w.rp()
 x=w.c
 x.toString
-w.bs2(A.f(x,C.c,y.F).ga79(),u)
+w.bs1(A.f(x,C.c,y.F).ga79(),u)
 break}},
-bs2(d,e){var x=this.c
+bs1(d,e){var x=this.c
 if(x==null)return
 switch(e){case"success":A.ag(x,d,C.Z,null)
 break
@@ -346,4 +346,4 @@ D.aND=new A.ns(A0.a9p,D.bvq,D.bfy,V.a9g,null,null,null,null,null,null,null,!0,nu
 D.aFy=new H.eh(D.aND,I.ai,C.N,null,null,null,null,!1,null)
 D.bVQ=new B.a29(null)
 D.bVR=new B.b_W(null)})()};
-(a=>{a["dhZuB4YuRujLk4C6GYzhqEXBkNc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["pxgkmRTVSHFtCSRaLypeJQwVPbQ="]=a.current})($__dart_deferred_initializers__);

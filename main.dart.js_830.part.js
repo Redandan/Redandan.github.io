@@ -390,7 +390,7 @@ $.dt8().a.h(0,u,w)
 A.bp(d,!1).f.bi(Ae.dvY(B.f.l(u)),y.X)}catch(t){v=A.u(t)
 if(d.e!=null)Al.d8(d,v,"Unable to contact buyer")}},
 u(d){var x,w,v=this,u=null,t=A.t(d),s=y.J,r=v.c,q=r.a,p=A.f(d,B.c,s).b2K(q),o=v.cUk(d),n=t.ok,m=n.x
-o=A.d(o,u,u,u,u,u,m==null?u:m.bw5(t.ax.k3,B.H,1.3),u,u,u)
+o=A.d(o,u,u,u,u,u,m==null?u:m.bw4(t.ax.k3,B.H,1.3),u,u,u)
 m=A.f(d,B.c,s).gv8()
 n=n.ax
 if(n==null)n=u
@@ -468,7 +468,7 @@ C.CC.prototype={
 R(){var x=$.ap(),w=y.S
 return new C.anh(x.$1$0(y.V),x.$1$0(y.w),x.$1$0(y.y),A.b4("SellerOrderManagementPage"),A.a([],y.s),A.q(w,y.m),A.aT(w),A.a([],y.d),null,null,null)}}
 C.anh.prototype={
-bp5(d){return this.y.d8(d,new C.cVd())},
+bp4(d){return this.y.d8(d,new C.cVd())},
 gAx(){return!0},
 Y(){var x,w=this
 w.clT()
@@ -579,7 +579,7 @@ lv(d,e){return this.cPr(d,e)},
 cPq(d){return this.lv(d,!1)},
 cPr(d,e){var x=0,w=A.l(y.H),v,u=2,t=[],s=this,r,q,p,o,n,m,l,k,j,i,h,g,f
 var $async$lv=A.h(function(a0,a1){if(a0===1){t.push(a1)
-x=u}for(;;)switch(x){case 0:g=s.bp5(d)
+x=u}for(;;)switch(x){case 0:g=s.bp4(d)
 if(s.c==null){x=1
 break}if(e){s.r.m(B.i,"Refreshing seller order list",null,null)
 g.d=0
@@ -630,7 +630,7 @@ break
 case 6:case 1:return A.j(v,w)
 case 2:return A.i(t.at(-1),w)}})
 return A.k($async$lv,w)},
-d19(d){var x,w,v=this.bp5(d)
+d19(d){var x,w,v=this.bp4(d)
 if(!v.e||v.b)return
 x=v.f.f
 w=B.d.gdj(x).at
@@ -662,7 +662,7 @@ t=J.h0(w,y.l)
 for(s=0;s<w;++s)t[s]=r.csn(s)
 w=Ad.D3(t,u,q)}else w=D.ad2
 return A.cU(v,x.ax.k2,w,q,q,q,q,D.bNM)},
-csn(d){var x,w,v,u,t,s=this,r=null,q=s.bp5(d)
+csn(d){var x,w,v,u,t,s=this,r=null,q=s.bp4(d)
 if(s.z.G(0,d))q.f.a4(new C.cV8(s,d))
 if(q.b&&q.a.length===0)return D.ad2
 if(q.c!=null&&q.a.length===0){x=s.c
@@ -1193,4 +1193,4 @@ D.bVT=new C.b_Y(null)
 D.bVU=new C.A3(D.bVT,null)
 D.ad2=new C.b0_(null)})();(function staticFields(){$.dLu=null})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"eDN","dBh",()=>A.b4("CancelOrderDialog"))})()};
-(a=>{a["Op2pywY6w3v/+eMGZBk1WqcC2bQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["wrW2D6KMlx2PgcwDNkAXdtjGYI0="]=a.current})($__dart_deferred_initializers__);

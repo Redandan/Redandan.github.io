@@ -29,8 +29,8 @@ if(x!=null&&J.p(x,!0))return!0}catch(t){w=A.u(t)
 this.a.m(B.aR,"navigator.standalone probe failed (non-iOS Safari)",w,null)}return!1}catch(t){v=A.u(t)
 this.a.m(B.q,"[PWA] Failed to check installation status: "+A.b(v),null,null)
 return!1}},
-bhf(){var x=0,w=A.l(y.e),v,u=2,t=[],s=this,r,q,p,o,n,m,l
-var $async$bhf=A.h(function(d,e){if(d===1){t.push(e)
+bhe(){var x=0,w=A.l(y.e),v,u=2,t=[],s=this,r,q,p,o,n,m,l
+var $async$bhe=A.h(function(d,e){if(d===1){t.push(e)
 x=u}for(;;)switch(x){case 0:m=s.b
 if(m==null){s.a.m(B.q,"[PWA] No deferred prompt available",null,null)
 v=!1
@@ -43,7 +43,7 @@ r=A.yo(m,"prompt",null,null,o)
 x=r!=null&&r!=null&&A.jy(r,"Promise")?7:8
 break
 case 7:x=9
-return A.c(A.eZ(A.fy(r),o),$async$bhf)
+return A.c(A.eZ(A.fy(r),o),$async$bhe)
 case 9:case 8:p.m(B.i,"[PWA] Install prompt shown",null,null)
 s.b=null
 v=!0
@@ -66,7 +66,7 @@ case 3:x=2
 break
 case 6:case 1:return A.j(v,w)
 case 2:return A.i(t.at(-1),w)}})
-return A.k($async$bhf,w)}}
+return A.k($async$bhe,w)}}
 var z=a.updateTypes([])
 C.bIy.prototype={
 $1(d){var x
@@ -86,4 +86,4 @@ x(C.bIx,A.A)
 w(A.bN,[C.bIy,C.bIz])})()
 var y={e:A.C("B"),a:A.C("A?"),f:A.C("~")};(function lazyInitializers(){var x=a.lazyFinal
 x($,"ez0","dt7",()=>new C.bIx(A.b4("PwaInstallService")))})()};
-(a=>{a["7dD228UytR/VqpKeAjWdEUQVqSM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["yr8+zKHF7U0OhsXkPjdMkHSU8dY="]=a.current})($__dart_deferred_initializers__);
