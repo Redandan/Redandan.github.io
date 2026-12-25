@@ -1,0 +1,1 @@
+export{_21_activateUpdate as activateUpdate,_21_checkForUpdate as checkForUpdate,_21_installState as installState,_21_promptInstall as promptInstall,_21_pwaState as pwaState,_21_startPwa as startPwa}from'./core.js';
