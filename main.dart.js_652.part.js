@@ -1,64 +1,85 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,D,E,B={
-rU(d,e,f,g,h){var y
-if(g.f>=d.gJ(d))return A.iD(e,!0,h)
-y=A.iD(e,!0,h)
-C.d.hF(y,new B.bSJ(d,g,f,h))
-return y},
-bSJ:function bSJ(d,e,f,g){var _=this
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,C,A,B={
+dH9(d,e,f,g,h,i,j,k){return new B.aE5(f,g,j,d,e,h,i,k)},
+aE5:function aE5(d,e,f,g,h,i,j,k){var _=this
 _.a=d
 _.b=e
 _.c=f
-_.d=g},
-om(d,e,f,g,h,i){return new B.adL(e,h,g,f,d,null,i.k("adL<0>"))},
-adL:function adL(d,e,f,g,h,i,j){var _=this
-_.c=d
-_.d=e
-_.e=f
-_.f=g
-_.r=h
-_.a=i
-_.$ti=j},
-bUv:function bUv(d){this.a=d}},F,G,H
+_.d=g
+_.e=h
+_.f=i
+_.r=j
+_.z=k},
+GW:function GW(d){this.a=d},
+bzx:function bzx(){}},D
 J=c[1]
-A=c[0]
-C=c[2]
-D=c[250]
-E=c[253]
-B=a.updateHolder(c[206],B)
-F=c[423]
-G=c[214]
-H=c[220]
-B.adL.prototype={
-u(d){var y,x,w,v=this,u=null,t=v.d
-t=t!=null&&v.e.an(t)?t:u
-y=A.d(v.r,u,u,C.X,u,u,u,u,u,u)
-x=v.e.geu()
-w=v.$ti
-x=x.em(x,new B.bUv(v),w.k("bi<1>")).eP(0)
-return new H.SN(v.c,new A.ez(1,C.bd,new A.ah(200,u,D.fe(A.aL(u,new A.e7(4,A.K(10),C.e4),u,C.hm,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,!0,u,u,u,!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u),y,t,!0,u,x,u,v.f,u,u,w.c),u),u),u)}}
-var z=a.updateTypes([])
-B.bSJ.prototype={
-$2(d,e){var y,x,w,v,u,t,s,r,q=this.b,p=this.a.i(0,q.f)
-if(p==null)return 0
-u=this.c
-y=u.$1(p).$1(d)
-x=u.$1(p).$1(e)
-t=A.dF(y)
-s=A.dF(x)
-if(t!=null&&s!=null)return q.r?C.j.c6(t,s):C.j.c6(s,t)
-try{w=A.ra(y)
-v=A.ra(x)
-u=q.r?J.xp(w,v):J.xp(v,w)
-return u}catch(r){q=q.r?J.xp(y,x):J.xp(x,y)
-return q}},
-$S(){return this.d.k("w(0,0)")}}
-B.bUv.prototype={
-$1(d){var y=null
-return E.cj(A.d(d.b,y,y,C.X,y,y,y,y,y,y),d.a,this.a.$ti.c)},
-$S(){return this.a.$ti.k("bi<1>(aG<1,m>)")}};(function inheritance(){var y=a.inherit
-y(B.bSJ,A.cp)
-y(B.adL,A.y)
-y(B.bUv,A.bN)})()
-A.b0(b.typeUniverse,JSON.parse('{"adL":{"y":[],"n":[]}}'));(function constants(){F.fs=new G.Yz(1,"status")})()};
-(a=>{a["vCMdNm+5yPwOcyRXIApYWyqSSP8="]=a.current})($__dart_deferred_initializers__);
+C=c[0]
+A=c[2]
+B=a.updateHolder(c[126],B)
+D=c[691]
+B.aE5.prototype={
+n(d,e){var x,w=this
+if(e==null)return!1
+if(w!==e){x=!1
+if(e instanceof B.aE5)if(e.a===w.a)if(e.b===w.b)if(J.p(e.c,w.c))if(J.p(e.d,w.d))if(e.e==w.e)if(e.f==w.f)if(e.r==w.r)x=e.z==w.z}else x=!0
+return x},
+gj(d){var x,w,v,u,t,s=this,r=A.f.gj(s.a),q=A.f.gj(s.b),p=s.c
+p=p==null?0:C.Q(p.a,p.b,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a)
+x=s.d
+x=x==null?0:C.Q(x.a,x.b,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a,A.a)
+w=s.e
+w=w==null?0:A.b.gj(w)
+v=s.f
+v=v==null?0:A.b.gj(v)
+u=s.r
+u=u==null?0:A.b.gj(u)
+t=s.z
+t=t==null?0:C.ad(t)
+return r+q+p+x+w+v+u+t},
+l(d){var x=this
+return"MemberSearchParam[page="+x.a+", size="+x.b+", startDate="+C.b(x.c)+", endDate="+C.b(x.d)+", keyword="+C.b(x.e)+", sortBy="+C.b(x.f)+", sortDirection="+C.b(x.r)+", userId=null, username=null, email=null, status="+C.b(x.z)+"]"},
+v(){var x,w=this,v=null,u="startDate",t="sortDirection",s=C.q(y.g,y.b)
+s.h(0,"page",w.a)
+s.h(0,"size",w.b)
+x=w.c
+if(x!=null)s.h(0,u,x.a2().a1())
+else s.h(0,u,v)
+x=w.d
+if(x!=null)s.h(0,"endDate",x.a2().a1())
+else s.h(0,"endDate",v)
+x=w.e
+if(x!=null)s.h(0,"keyword",x)
+else s.h(0,"keyword",v)
+x=w.f
+if(x!=null)s.h(0,"sortBy",x)
+else s.h(0,"sortBy",v)
+x=w.r
+if(x!=null)s.h(0,t,x)
+else s.h(0,t,v)
+s.h(0,"userId",v)
+s.h(0,"username",v)
+s.h(0,"email",v)
+x=w.z
+if(x!=null)s.h(0,"status",x)
+else s.h(0,"status",v)
+return s}}
+B.GW.prototype={
+l(d){return this.a},
+v(){return this.a}}
+B.bzx.prototype={
+D(d){if(d!=null)switch(d){case"ACTIVE":return D.b9j
+case"INACTIVE":return D.b9m
+case"SUSPENDED":return D.b9n
+case"BANNED":return D.b9k
+case"DELETED":return D.b9l
+case"unknown_default_open_api":return D.b9o}return null}}
+var z=a.updateTypes([]);(function inheritance(){var x=a.inheritMany
+x(C.A,[B.aE5,B.GW,B.bzx])})()
+var y={g:C.B("m"),b:C.B("@")};(function constants(){D.KF=new B.bzx()
+D.b9j=new B.GW("ACTIVE")
+D.b9k=new B.GW("BANNED")
+D.b9l=new B.GW("DELETED")
+D.b9m=new B.GW("INACTIVE")
+D.b9n=new B.GW("SUSPENDED")
+D.b9o=new B.GW("unknown_default_open_api")})();(function staticFields(){$.bzy=null})()};
+(a=>{a["cZX4ANOUUs9ZxeoVZgvzJIkx9uE="]=a.current})($__dart_deferred_initializers__);

@@ -1,20 +1,18 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-bPN(d){var x=A.W(["orderId",d],y.g,y.b)
-return new B.aJb("SellerOrderDetailRoute",new A.CB(null,d),x,C.ad,null,"")},
-aJb:function aJb(d,e,f,g,h,i){var _=this
-_.a=d
-_.b=e
-_.c=f
-_.d=g
-_.e=h
-_.f=i}}
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C,D={
+j0(d,e,f,g,h){var x,w,v=null,u=A.t(d).ax,t=A.t(d).ok.z
+t.toString
+x=u.rx
+if(x==null)x=u.k3
+t=A.d(e,v,2,B.X,v,v,t.bW(x,g?B.Y:B.ax),v,v,v)
+x=A.t(d).ok.z
+x.toString
+w=g?B.Y:B.ax
+return new A.L(C.ai,A.G(A.a([new A.ah(h,v,t,v),A.Y(A.d(f,v,v,v,v,v,x.bW(g?u.b:v,w),v,v,v),1,v)],y.a),B.m,v,B.e,B.h,0,v,v),v)}}
 A=c[0]
-C=c[2]
-B=a.updateHolder(c[143],B)
-B.aJb.prototype={}
-var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
-x(B.aJb,A.cu)})()
-A.b0(b.typeUniverse,JSON.parse('{"aJb":{"cu":["CB"]}}'))
-var y={g:A.C("m"),b:A.C("@")}};
-(a=>{a["To0MSUVQOqatECOjETcw2Kkjufk="]=a.current})($__dart_deferred_initializers__);
+B=c[2]
+C=c[325]
+D=a.updateHolder(c[116],D)
+var z=a.updateTypes([])
+var y={a:A.B("v<n>")}};
+(a=>{a["uv+TQFicYNHd/99Y8ojZurDzpFw="]=a.current})($__dart_deferred_initializers__);
