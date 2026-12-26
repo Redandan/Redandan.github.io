@@ -1,0 +1,130 @@
+/* web/app/features/seller-product/seller-product.css */
+.seller-product-summary {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  text-align: left;
+}
+.seller-product-summary p {
+  margin: 4px 0 0;
+}
+.seller-product-summary > div {
+  min-width: 0;
+}
+.seller-product-thumb {
+  position: relative;
+  flex: 0 0 72px;
+  width: 72px;
+  height: 72px;
+  border: 1px solid var(--line,#dce2ed);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+.seller-product-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.seller-product-missing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-2,#f3f4f6);
+  color: var(--muted,#6b7280);
+}
+.seller-product-count {
+  position: absolute;
+  right: 2px;
+  bottom: 2px;
+  border-radius: 999px;
+  padding: 0 6px;
+  font-size: 12px;
+  background: rgb(0 0 0/.6);
+  color: #fff;
+}
+.ui-root button.seller-product-open {
+  background: none;
+  border: 0;
+  padding: 0;
+  min-height: 32px;
+  color: inherit;
+  text-align: left;
+}
+.seller-product-price {
+  font-weight: 700;
+}
+.seller-product-bulk {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.seller-product-end {
+  text-align: center;
+}
+.seller-product-section {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.seller-product-images {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.seller-product-images li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 160px;
+}
+.seller-product-images img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border: 1px solid var(--line,#dce2ed);
+  border-radius: 8px;
+  background: #fff;
+}
+.seller-product-buyer-field {
+  border-top: 1px solid var(--line,#dce2ed);
+  padding-top: 8px;
+  margin-bottom: 8px;
+}
+.seller-product-service {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  align-items: center;
+}
+.seller-product-map {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #dde;
+  touch-action: none;
+  cursor: crosshair;
+}
+.seller-product-map img {
+  position: absolute;
+  width: 256px;
+  height: 256px;
+  max-width: none;
+  -webkit-user-select: none;
+  user-select: none;
+  pointer-events: none;
+}
+.seller-product-pin {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  color: #b42e42;
+  font-size: 28px;
+  line-height: 1;
+  pointer-events: none;
+}
