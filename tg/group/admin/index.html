@@ -135,6 +135,7 @@
             return;
           }
           window.AgoraLegacyAuth.setItem('_tg_store_jwt', jwt);
+          window.AgoraLegacyAuth.setItem('_tg_store_issued_at', String(Date.now()));
           window.AgoraLegacyAuth.setItem('_tg_store_uid', userId);
           window.AgoraLegacyAuth.setItem('_tg_store_role', userRole);
           var targetPath = resolveTargetPath();

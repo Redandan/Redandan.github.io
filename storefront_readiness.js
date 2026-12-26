@@ -119,6 +119,16 @@
     return context;
   }
 
+  // Flutter preferences hold a JSON string.
+  function preference(raw) {
+    try {
+      var value = JSON.parse(raw);
+      return typeof value === 'string' ? value : '';
+    } catch (_) {
+      return '';
+    }
+  }
+
   function transport(rootObject, event, attempt) {
     if (!event || typeof rootObject.fetch !== 'function') return Promise.resolve(null);
     var headers = {
@@ -126,9 +136,11 @@
       'Content-Type': 'application/json',
     };
     try {
+      // Only a sign-in in use. A host page's hand-over (_tg_store_jwt) may name
+      // another account and counts once the app has taken it.
       var token = isSessionHost(rootObject) ? '' : String(
         (rootObject.localStorage &&
-          (rootObject.localStorage.getItem('_tg_store_jwt') ||
+          (preference(rootObject.localStorage.getItem('flutter.auth_token')) ||
             rootObject.localStorage.getItem('access_token'))) ||
         '',
       ).trim();

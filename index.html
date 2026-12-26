@@ -1,8 +1,11 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="referrer" content="strict-origin"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="version" content="1.0.5061+5061"><meta name="source-commit" content="5679bcd154e254cab29295f8d42bfb4005779508"><title>AgoraMarket</title><link rel="manifest" href="/manifest.json"><style>html{margin:0;background:#f8f9fa;color:#1a1a1a;font:16px/1.5 system-ui}body{margin:0;background:inherit;color:inherit}body{padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}a{color:inherit}</style><script>try{const r=(k,d)=>JSON.parse(localStorage.getItem('flutter.'+k))??d,dark=r('system_theme',true)?matchMedia('(prefers-color-scheme: dark)').matches:r('dark_mode',false);if(dark){document.documentElement.style.background='#0a0a0a';document.documentElement.style.color='#f0f0f0';}}catch{}</script></head><body><p id="entry-status" role="status">正在開啟 AgoraMarket…</p><a href="/buyer/">開啟買家首頁</a><script>globalThis.__AGORA_SPLIT_ENTRY__={"source_commit":"5679bcd154e254cab29295f8d42bfb4005779508","documents":{"buyer":"ecc6491fb9ae208b026345925afe10c16d2d61b48af235492165075c4b328d97","flutter":"54df5aa14a19b7faf8e7d237f36171816132455288abe2f1cf8fe179431d2c18"}};
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="referrer" content="strict-origin"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="version" content="1.0.5071+5071"><meta name="source-commit" content="379210f4af0ffe905a048f1d911650aa70222a91"><title>AgoraMarket</title><link rel="manifest" href="/manifest.json"><style>html{margin:0;background:#f8f9fa;color:#1a1a1a;font:16px/1.5 system-ui}body{margin:0;background:inherit;color:inherit}body{padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}a{color:inherit}</style><script>try{const r=(k,d)=>JSON.parse(localStorage.getItem('flutter.'+k))??d,dark=r('system_theme',true)?matchMedia('(prefers-color-scheme: dark)').matches:r('dark_mode',false);if(dark){document.documentElement.style.background='#0a0a0a';document.documentElement.style.color='#f0f0f0';}}catch{}</script></head><body><p id="entry-status" role="status">正在開啟 AgoraMarket…</p><a href="/buyer/">開啟買家首頁</a><script>globalThis.__AGORA_SPLIT_ENTRY__={"source_commit":"379210f4af0ffe905a048f1d911650aa70222a91","documents":{"buyer":"be39b2f4c09995eb79a4a65a95bc2b521a145acb0e9d8cde8a5807e51a882553"}};
 /* Public entry routing only. Presentation hints never select an account, grant
  * a role, copy credentials, or change the backend's original authorization. */
 (function(root){
  'use strict';
+ // Routes web/app batches have taken over; filled in by scripts/features.mjs.
+ const claims=[{"pattern":"^\\/seller\\/orders\\/?$"},{"pattern":"^\\/seller\\/orders\\/[^\\/]+\\/?$"},{"pattern":"^\\/seller\\/orders\\/[^\\/]+\\/refund\\/review\\/?$"},{"pattern":"^\\/orders\\/[^\\/]+\\/refund\\/review\\/?$"},{"pattern":"^\\/seller\\/?$","query":{"tab":"orders"},"to":"/seller/orders"},{"pattern":"^\\/seller\\/guidelines\\/?$"},{"pattern":"^\\/seller\\/analytics\\/?$"},{"pattern":"^\\/seller\\/rating\\/?$"},{"pattern":"^\\/seller\\/creator-contents\\/?$"},{"pattern":"^\\/seller\\/demands\\/?$"},{"pattern":"^\\/seller\\/application\\/?$"},{"pattern":"^\\/seller\\/store-settings\\/?$"},{"pattern":"^\\/seller\\/storefront-home\\/?$"},{"pattern":"^\\/seller\\/storefront-home\\/edit\\/?$"},{"pattern":"^\\/seller\\/storefront-home\\/preview\\/?$"},{"pattern":"^\\/seller\\/products\\/?$"},{"pattern":"^\\/seller\\/product\\/?$"},{"pattern":"^\\/seller\\/?$","query":{"tab":"products"},"to":"/seller/products"},{"pattern":"^\\/seller\\/product\\/ai-import-setup\\/?$"},{"pattern":"^\\/seller\\/product\\/import\\/?$"},{"pattern":"^\\/seller\\/product\\/import-pc\\/?$"},{"pattern":"^\\/seller\\/?$"},{"pattern":"^\\/seller\\/profile\\/?$"},{"pattern":"^\\/seller\\/home\\/?$","to":"/seller"},{"pattern":"^\\/seller\\/wallet\\/?$","to":"/wallet"},{"pattern":"^\\/seller\\/messages\\/?$","to":"/notifications"},{"pattern":"^\\/tg\\/group\\/admin\\/?$"},{"pattern":"^\\/support\\/workbench\\/?$"},{"pattern":"^\\/delivery\\/?$"},{"pattern":"^\\/delivery\\/register\\/?$"},{"pattern":"^\\/delivery\\/orders\\/[^\\/]+\\/?$"},{"pattern":"^\\/delivery\\/history-orders\\/?$"},];
+ const claimed=route=>claims.find(c=>new RegExp(c.pattern).test(route.pathname)&&Object.entries(c.query||{}).every(([k,v])=>route.searchParams.get(k)===v));
  const proofKeys=['webSessionVersion','bindingVersion','flowId','completionCode','tokenId'];
  function parts(raw,origin){
   if(typeof raw!=='string'||!raw.startsWith('/')||raw.startsWith('//')||raw.includes('\\')||/[\x00-\x1f\x7f]/.test(raw))return null;
@@ -12,21 +15,34 @@
   if(route.origin!==origin||route.hash)return null;
   return route;
  }
- function classify(href,presentation){
+ function classify(href){
   const url=new URL(href),fragment=url.hash.slice(1),split=fragment.indexOf('?'),hashQuery=new URLSearchParams(split<0?fragment:fragment.slice(split+1));
   const proof=proofKeys.some(k=>url.searchParams.has(k)||hashQuery.has(k));
   // Proof stays in this one canonical callback document until its original
   // inline parser takes it. It is never copied to a new URL or storage.
-  if(url.pathname==='/oauth2-callback'||proof){return {kind:'callback',presentation:presentation==='flutter'?'flutter':'buyer',invalidPath:url.pathname!=='/oauth2-callback'||!!url.hash};}
+  if(url.pathname==='/oauth2-callback'||proof){return {kind:'callback',invalidPath:url.pathname!=='/oauth2-callback'||!!url.hash};}
+  // A Mini App opened on the bare root address: Telegram puts its launch data in
+  // the fragment. /tg/store/ verifies it and hands the sign-in to the HTML app,
+  // which asks before it replaces another account. Only this same-origin host
+  // receives the fragment, unchanged, so Telegram's own SDK can read it there.
+  if((url.pathname==='/'||url.pathname==='/index.html')&&!fragment.startsWith('/')&&hashQuery.get('tgWebAppData'))return {kind:'telegram',route:'/tg/store/'+url.search+url.hash};
   const raw=fragment||url.pathname+url.search,route=parts(raw,url.origin);
   if(!route)return {kind:'buyer',route:'/'};
   const segments=route.pathname.split('/').filter(Boolean);
-  if(['admin','seller','delivery'].includes(segments[0])||(segments[0]==='tg'&&segments[1]==='group'&&segments[2]==='admin')||route.pathname==='/support/workbench')return {kind:'flutter',route:route.pathname+route.search};
+  // The administration console is its own document at /admin/.
+  if(segments[0]==='admin')return {kind:'admin',route:route.pathname.replace(/\/index\.html$/,'')+route.search};
+  // Claimed addresses keep their public query or are rewritten.
+  const claim=claimed(route);
+  if(claim)return {kind:'buyer',route:claim.to||route.pathname+route.search};
+  // An address nothing claims gets the HTML app's not-found page. It reads no
+  // account.
   return {kind:'buyer',route:normalizeBuyerRoute(route.pathname+route.search,url.origin)};
  }
  function normalizeBuyerRoute(raw,origin){
   const route=parts(raw,origin);if(!route)return '/';let path=route.pathname;
-  if(path==='/index.html'||path==='/buyer'||path==='/buyer/'||path==='/buyer/index.html')path='/';
+  // A path a web/app batch claims keeps its shape; the rewrites below are for the rest.
+  if(claimed(route))return path+route.search;
+  if(path==='/index.html'||path==='/flutter.html'||path==='/buyer'||path==='/buyer/'||path==='/buyer/index.html')path='/';
   path=path.replace(/^\/store\/(\d+)$/, '/stores/$1').replace(/^\/preview\/products\/(\d+)$/, '/products/$1').replace(/^\/preview\/store\/(\d+)$/, '/stores/$1').replace(/^\/storefront\/home\/(\d+)$/, '/stores/$1/home');
   // AddAddressRoute is now a dedicated editor, preserving its legacy URL.
   if(/^\/address\/add\/?$/.test(path)){path='/addresses';route.searchParams.set('new','1');}
@@ -39,9 +55,15 @@
   return path+route.search;
  }
  function buyerLocation(href,source){
+  return entryLocation(href,source,'buyer','/buyer/');
+ }
+ function adminLocation(href,source){
+  return entryLocation(href,source,'admin','/admin/');
+ }
+ function entryLocation(href,source,kind,document){
   const input=new URL(href),decision=classify(href);
-  if(decision.kind!=='buyer')throw Error('Only ordinary buyer entries may navigate');
-  const target=new URL('/buyer/',input.origin),language=input.searchParams.get('lang')?.trim();
+  if(decision.kind!==kind)throw Error('Only ordinary '+kind+' entries may navigate');
+  const target=new URL(document,input.origin),language=input.searchParams.get('lang')?.trim();
   // Carry only the supported presentation parameter. Callback proofs and
   // arbitrary query data never travel through this ordinary navigation.
   if(/^(?:zh(?:[-_](?:TW|CN|Hant|Hans))?|en(?:[-_]US)?|th(?:[-_]TH)?)$/i.test(language||''))target.searchParams.set('lang',language);
@@ -51,26 +73,24 @@
   target.hash=decision.route;
   return target.pathname+target.search+target.hash;
  }
- root.AgoraBuyerEntry=Object.freeze({classify,normalizeBuyerRoute,buyerLocation});
+ root.AgoraBuyerEntry=Object.freeze({classify,normalizeBuyerRoute,buyerLocation,adminLocation});
 })(typeof globalThis!=='undefined'?globalThis:window);
-
-/* Generated root/404 loader. Ordinary buyer entries navigate to /buyer/;
- * only explicit management routes load the preserved Flutter document. */
+/* Generated root/404 loader. Buyer entries navigate to /buyer/ and the console
+ * to /admin/; an OAuth callback stays at its address and shows the buyer
+ * document there. */
 (async()=>{
  'use strict';
- const config=globalThis.__AGORA_SPLIT_ENTRY__,key='agora_entry_presentation';let hint;
- try{hint=sessionStorage.getItem(key);}catch{}
- const decision=AgoraBuyerEntry.classify(location.href,hint);
- async function replaceDocument(kind){
-  const source=kind==='flutter'?'/flutter.html':'/buyer/index.html';
-  const response=await fetch(source,{cache:'no-store',credentials:'omit',referrerPolicy:'strict-origin'});
+ const config=globalThis.__AGORA_SPLIT_ENTRY__,key='agora_entry_presentation';
+ const decision=AgoraBuyerEntry.classify(location.href);
+ async function showBuyerDocument(){
+  const response=await fetch('/buyer/index.html',{cache:'no-store',credentials:'omit',referrerPolicy:'strict-origin'});
   if(!response.ok)throw Error('Entry document unavailable');
   if(new URL(response.url).origin!==location.origin)throw Error('Entry origin changed');
   const bytes=await response.arrayBuffer(),hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),v=>v.toString(16).padStart(2,'0')).join('');
-  if(!config||hash!==config.documents[kind])throw Error('Entry version changed');
+  if(!config||hash!==config.documents.buyer)throw Error('Entry version changed');
   const html=new TextDecoder().decode(bytes);
-  if(!html.includes('data-agora-entry="'+kind+'"'))throw Error('Entry document invalid');
-  try{sessionStorage.setItem(key,kind);}catch{}
+  if(!html.includes('data-agora-entry="buyer"'))throw Error('Entry document invalid');
+  try{sessionStorage.setItem(key,'buyer');}catch{}
   // These bytes are the same-origin build artifact. No URL, proof or account
   // data is interpolated into HTML; its original inline callback parser runs.
   document.open();document.write(html);document.close();
@@ -79,11 +99,18 @@
   if(decision.kind==='callback'){
    // Drop every supplied proof on a noncanonical path before presenting a
    // definite invalid entry. The sentinel lacks the required flow/code.
-   if(decision.invalidPath){history.replaceState(null,'','/oauth2-callback?webSessionVersion=2');await replaceDocument('buyer');return;}
-   await replaceDocument(decision.presentation);return;
+   if(decision.invalidPath)history.replaceState(null,'','/oauth2-callback?webSessionVersion=2');
+   await showBuyerDocument();return;
   }
   try{sessionStorage.removeItem('_404_redirect_path');}catch{}
-  if(decision.kind==='flutter'){await replaceDocument('flutter');return;}
+  // Replaced, so Back never returns to an address that carries launch data.
+  if(decision.kind==='telegram'){location.replace(decision.route);return;}
+  if(decision.kind==='admin'){
+   // This loader at /admin/ means the server has no directory index there;
+   // navigating again would not leave it.
+   if(/^\/admin\/(?:index\.html)?$/.test(location.pathname))throw Error('Console document unavailable');
+   location.replace(AgoraBuyerEntry.adminLocation(location.href,config?.source_commit));return;
+  }
   try{sessionStorage.setItem(key,'buyer');}catch{}
   location.replace(AgoraBuyerEntry.buyerLocation(location.href,config?.source_commit));
  }catch{

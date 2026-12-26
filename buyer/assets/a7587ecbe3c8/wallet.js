@@ -1,0 +1,1 @@
+import{walletHome as a}from"./wallet-home.js";import{withdrawalPendingMarkup as e}from"./withdraw-markup.js";export{deposit}from"./deposit-page.js";export{withdraw}from"./withdraw-page.js";export{transactions,transaction}from"./transaction-pages.js";export{stake}from"./staking-page.js";export async function wallet(r){return a(r,{withdrawalPanel:(t,o)=>e(t,o,{cancel:!1})})}

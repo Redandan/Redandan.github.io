@@ -1,0 +1,1 @@
+async function s(t,a,r,n){return t.active()?(addEventListener("agora-buyer-realtime",i=>{if(!t.active())return;let e;try{e=JSON.parse(i.detail)}catch{return}e.buyerId===a&&r.includes(e.event)&&n(e.event,e.data??{})},{signal:t.signal}),(await t.api.command("realtime.start")).connected):!1}export{s as subscribe};

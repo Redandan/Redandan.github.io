@@ -1,0 +1,1 @@
+function i(o,u,d){let s=0,t={status:"loading"},e=a=>{t=a,d(a)};return{get state(){return t},async reload(){let a=++s,n=()=>a===s&&o.active();if(o.active()){e({status:"loading",data:t.data});try{let r=await u();n()&&e({status:"ready",data:r})}catch(r){n()&&r.name!=="AbortError"&&e({status:"error",error:r,data:t.data})}}}}}export{i as a};

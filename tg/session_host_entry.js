@@ -1,15 +1,24 @@
 // Runs synchronously after Telegram's SDK and before Flutter/analytics. The
 // SDK keeps its launch proof in this document; this code persists no proof.
+// A host marked data-app="html" has no application of its own: once routed, it
+// opens the HTML app, and the proof stays behind with this document.
 (function () {
   'use strict';
   var marker = document.querySelector('meta[name="agora-telegram-host"]');
   if (!marker) return;
   var host = marker.content;
   var location = window.location;
+  var html = !!marker.getAttribute && marker.getAttribute('data-app') === 'html';
+  function openApp(languageQuery, fragment) {
+    location.replace('/' + languageQuery + fragment);
+  }
   // A reload/Back of an existing Flutter route belongs to that route and its
   // pending operation. Never restart a provider just because the SDK remains.
   if (String(location.hash || '').indexOf('#/') === 0 &&
-      !/(?:^|[?&])tgWebApp(?:Data|Version|Platform)=/.test(location.search || '')) return;
+      !/(?:^|[?&])tgWebApp(?:Data|Version|Platform)=/.test(location.search || '')) {
+    if (html) openApp('', location.hash);
+    return;
+  }
   var tg = window.Telegram && window.Telegram.WebApp;
   var target;
   var routeTarget;
@@ -48,6 +57,19 @@
   // Keep this document/SDK alive, remove launch data from the visible URL,
   // and retain the host path so subsequent reloads load the same Flutter shell.
   window.history.replaceState(null, '', location.pathname + languageQuery + '#' + path);
+  var probing = host === 'store' && location.origin !== 'https://redandan.github.io' &&
+    routeTarget.probe;
+  if (html) {
+    // The HTML app loads no Telegram SDK, so the sheet is opened up here.
+    try { if (tg) { tg.ready && tg.ready(); tg.expand && tg.expand(); } } catch (_) { /* optional */ }
+    // After the parser finished, so the readiness script has recorded the attempt.
+    // A probe waits for its Continue button.
+    if (!probing) {
+      document.addEventListener('DOMContentLoaded', function () {
+        openApp(languageQuery, '#' + path);
+      }, { once: true });
+    }
+  }
 
   // Only non-secret launch metadata reaches diagnostics/readiness. It grants no
   // identity and is never a replacement for the signed server-side attribution.
@@ -86,7 +108,10 @@
           };
           var next = document.createElement('button'); next.textContent = 'Continue';
           next.style.marginLeft = '12px';
-          next.onclick = function () { dialog.close(); dialog.remove(); };
+          next.onclick = function () {
+            dialog.close(); dialog.remove();
+            if (html) openApp(languageQuery, '#' + path);
+          };
           [title, note, pre, copy, next].forEach(function (node) { dialog.appendChild(node); });
           document.body.appendChild(dialog);
           dialog.showModal();

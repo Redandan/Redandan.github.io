@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="agora-frontend-sha" content="local" />
+  <meta name="agora-frontend-sha" content="379210f4af0ffe905a048f1d911650aa70222a91" />
   <title>AgoraMarket</title>
   <style>
     html, body {
@@ -106,7 +106,7 @@
   <script src="../../legacy_auth_guard.js"></script>
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
   <script src="../../storefront_readiness.js"></script>
-  <script src="./tg_store_routing.js"></script>
+  <script src="./tg_store_routing.379210f4af0f.js"></script>
   <script>
     (function () {
       var API_BASE = 'https://agoramarketapi.purrtechllc.com/api';
@@ -432,6 +432,7 @@
       function persistHostSession(routeTarget, jwt, userId, userRole, themeMode) {
         try {
           window.AgoraLegacyAuth.setItem('_tg_store_jwt', jwt);
+          window.AgoraLegacyAuth.setItem('_tg_store_issued_at', String(Date.now()));
           window.AgoraLegacyAuth.setItem('_tg_store_uid', userId);
           window.AgoraLegacyAuth.setItem('_tg_store_role', userRole);
           window.AgoraLegacyAuth.setItem('_tg_store_target_path', routeTarget.targetPath);

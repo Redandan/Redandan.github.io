@@ -1,0 +1,15 @@
+/* web/app/features/tg-partner/tg-partner.css */
+.tg-partner-item {
+  padding: 12px 0;
+  border-top: 1px solid rgba(127, 127, 127, .25);
+}
+.tg-partner-item h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+.tg-partner-notice {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid currentColor;
+}

@@ -1,0 +1,140 @@
+/* web/app/features/seller/seller-orders.css */
+.seller-orders {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 12px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.seller-tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  margin-bottom: 12px;
+}
+.seller-tabs a {
+  flex: 0 0 auto;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--text);
+  text-decoration: none;
+}
+.seller-tabs a[aria-current=page] {
+  border-color: var(--primary);
+  color: var(--primary);
+  font-weight: 700;
+}
+.seller-order header,
+.seller-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.seller-badge {
+  flex: 0 0 auto;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary);
+}
+.seller-badge[data-tone=urgent] {
+  color: var(--danger);
+}
+.seller-badge[data-tone=waiting] {
+  color: var(--muted);
+}
+.seller-muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+.seller-ellipsis {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.seller-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+}
+.seller-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0;
+}
+.seller-small {
+  padding: 4px 10px;
+  font-size: 12px;
+  min-height: 32px;
+}
+.seller-open {
+  display: inline-block;
+  padding: 10px 0;
+}
+.seller-row {
+  display: flex;
+  gap: 12px;
+}
+.seller-row dt {
+  flex: 0 0 34%;
+  color: var(--muted);
+}
+.seller-row dd {
+  margin: 0;
+  min-width: 0;
+}
+.seller-item {
+  display: flex;
+  gap: 12px;
+}
+.seller-item img,
+.seller-evidence img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.seller-evidence {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.seller-check {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+.seller-form select,
+.seller-form input:not([type=checkbox]),
+.seller-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+.seller-actions .seller-link {
+  display: inline-block;
+  padding: .45rem .8rem;
+  border: 1px solid currentColor;
+  border-radius: .4rem;
+  text-decoration: none;
+  min-height: 2.75rem;
+  box-sizing: border-box;
+}
+.seller-evidence figure {
+  margin: 0;
+}
+.seller-quick button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-top: .4rem;
+  white-space: normal;
+}
+.seller-form[hidden] {
+  display: none;
+}
