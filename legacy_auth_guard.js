@@ -13,7 +13,7 @@
   var retired = false;
   var listeners = new Set();
   // A cooperating legacy document also owns its original credential snapshot.
-  // Another page's login/logout must stop late responses before V2 adoption.
+  // Another page's login/logout must stop late responses.
   // Derived game handoffs use their parent runtime's separate ownership check.
   var credentialKeys = ['flutter.auth_token', 'flutter.refresh_token',
     'access_token', 'refresh_token', '_tg_store_jwt'];
@@ -21,12 +21,7 @@
   try {
     credentialKeys.forEach(function (key) { credentials[key] = root.localStorage.getItem(key); });
   } catch (_) { retired = true; }
-  var keys = ['agora.webSession.v2', 'agora.webSession.adopted',
-    'agora.webSession.legacyMigration', 'agora.guestCart.v2', 'agora.guestCart.adopted',
-    // Canonical selection precedes adoption. Independent legacy documents
-    // must retire during that interval too, including malformed selections.
-    'agora.webSession.selection', 'agora.webSession.selectionJournal',
-    'agora.webSession.sourceSelection'];
+  var keys = ['agora.guestCart.v2', 'agora.guestCart.adopted'];
 
   function retire() {
     if (retired) return;

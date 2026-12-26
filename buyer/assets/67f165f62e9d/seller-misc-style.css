@@ -1,0 +1,38 @@
+/* web/app/features/seller-misc/seller-misc.css */
+.seller-misc-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  margin-bottom: 12px;
+}
+.seller-misc-grid .panel {
+  margin: 0;
+}
+.seller-misc-value {
+  font-size: 22px;
+  font-weight: 700;
+}
+.seller-misc-bar {
+  display: grid;
+  grid-template-columns: 4em 1fr auto;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+}
+.seller-misc-bar progress {
+  width: 100%;
+}
+.seller-misc-text {
+  white-space: pre-wrap;
+}
+.seller-misc-reply {
+  border-left: 3px solid var(--line,#dce2ed);
+  padding-left: 12px;
+  margin: 8px 0;
+}
+.seller-misc-notice {
+  border: 1px solid var(--danger,#b42e42);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}

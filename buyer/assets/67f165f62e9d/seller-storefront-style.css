@@ -1,0 +1,58 @@
+/* web/app/features/seller-storefront/seller-storefront.css */
+.seller-storefront-url {
+  font-family: ui-monospace, monospace;
+  font-size: .85rem;
+  overflow-wrap: anywhere;
+}
+.seller-storefront-note {
+  color: var(--danger, #c0392b);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.seller-storefront-tiles {
+  display: grid;
+  gap: .75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+.seller-storefront-tiles a {
+  display: grid;
+  gap: .25rem;
+  padding: .75rem 1rem;
+  border: 1px solid var(--line, rgba(127, 127, 127, .3));
+  border-radius: .75rem;
+  color: inherit;
+  text-decoration: none;
+}
+.seller-storefront-tiles small {
+  opacity: .75;
+}
+.seller-storefront-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+.seller-storefront-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  font-size: .85rem;
+}
+.seller-storefront-code {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 55vh;
+  resize: vertical;
+  padding: .75rem;
+  border: 1px solid #334155;
+  border-radius: .75rem;
+  background: #0b1120;
+  color: #e5e7eb;
+  font: 13px/1.62 ui-monospace, monospace;
+  white-space: pre;
+  tab-size: 2;
+}
+.seller-storefront-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}

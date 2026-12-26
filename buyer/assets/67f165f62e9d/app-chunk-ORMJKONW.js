@@ -1,0 +1,1 @@
+function i(s,u,c){let n=0,t={status:"loading"};const e=a=>{t=a,c(a)};return{get state(){return t},async reload(){const a=++n,o=()=>a===n&&s.active();if(s.active()){e({status:"loading",data:t.data});try{const r=await u();o()&&e({status:"ready",data:r})}catch(r){o()&&r.name!=="AbortError"&&e({status:"error",error:r,data:t.data})}}}}}export{i as query};

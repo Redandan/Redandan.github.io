@@ -1,0 +1,26 @@
+/* web/app/features/seller-import/seller-import.css */
+.seller-import-url {
+  overflow-wrap: anywhere;
+  -webkit-user-select: all;
+  user-select: all;
+  font-family: monospace;
+}
+.seller-import-problem {
+  color: #b42e42;
+  margin: 4px 0 0;
+}
+.seller-import-title {
+  overflow-wrap: anywhere;
+}
+.seller-import-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+.seller-import-images img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}

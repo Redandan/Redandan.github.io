@@ -1,0 +1,72 @@
+/* web/app/features/seller-store/seller-store.css */
+.seller-store-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+.seller-store-row > div {
+  min-width: 0;
+}
+.seller-store-row p {
+  margin: 4px 0 0;
+}
+.seller-store-text {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.seller-store-notice {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid currentColor;
+}
+.seller-store-logo {
+  display: block;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 8px 0;
+}
+.seller-store-cover {
+  display: block;
+  width: min(100%, 360px);
+  aspect-ratio: 3/1;
+  border-radius: 8px;
+  object-fit: cover;
+  margin: 8px 0;
+}
+.seller-store-map-canvas {
+  position: relative;
+  height: 240px;
+  overflow: hidden;
+  border-radius: 8px;
+  touch-action: none;
+  cursor: grab;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.seller-store-map-canvas img {
+  position: absolute;
+  width: 256px;
+  height: 256px;
+  max-width: none;
+  pointer-events: none;
+}
+.seller-store-map-pin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 50%;
+  background: #d32f2f;
+  border: 2px solid #fff;
+  pointer-events: none;
+}
+.seller-store-attribution {
+  font-size: 12px;
+  margin: 4px 0;
+}
