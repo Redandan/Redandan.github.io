@@ -1,10 +1,10 @@
 {
   "app_name": "agora_buyer_html",
-  "version": "1.0.5075",
-  "build_number": "5075",
-  "source_commit": "74c2967740f29140d3ede72606f115774e7efded",
+  "version": "1.0.5076",
+  "build_number": "5076",
+  "source_commit": "6df75e15a59c90b912ad9cfbf093fa2da9d9b8bc",
   "source_dirty": false,
-  "asset_path": "assets/74c2967740f2",
+  "asset_path": "assets/6df75e15a59c",
   "web_session_flags": {
     "AGORA_WEB_SESSION_V2_ENABLED": false,
     "AGORA_WEB_SESSION_V2_RECOVERY_AVAILABLE": false,

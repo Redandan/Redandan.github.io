@@ -1,41 +1,25 @@
 <!doctype html>
 <html data-agora-entry="buyer" lang="zh-Hant" data-theme="light">
-<head><script>try{sessionStorage.setItem("agora_entry_presentation","buyer");}catch{}</script><base href="/buyer/">
+<head><script src="./assets/6df75e15a59c/pages/buyer.b14d18db8264.js"></script><base href="/buyer/">
   <meta charset="utf-8">
   <meta name="referrer" content="strict-origin">
-  <script id="buyer-legacy-oauth-entry">
-  (()=>{'use strict';
-    let url=new URL(location.href),proof=null;
-    if(url.pathname!=='/oauth2-callback'||(!url.searchParams.has('tokenId')&&!url.searchParams.has('error')))return;
-    const params=url.searchParams,token=params.get('tokenId');
-    proof={status:'invalid'};
-    if(!url.hash&&!params.has('error')&&Array.from(params.keys()).every(k=>k==='tokenId')&&params.getAll('tokenId').length===1&&/^[A-Za-z0-9_-]{16,256}$/.test(token||''))proof={status:'ready',tokenId:token};
-    try{history.replaceState(null,'','/oauth2-callback');}catch{proof={status:'invalid'};}
-    url=null;
-    Object.defineProperty(window,'__AGORA_BUYER_LEGACY_OAUTH_ENTRY__',{value:true});
-    // The marker carries purpose only. Its original account is checked by the
-    // SDK adapter before confirmation; a stale marker must never become login.
-    try{if(sessionStorage.getItem('agora_buyer_legacy_google_binding_v1')!==null)Object.defineProperty(window,'__AGORA_BUYER_LEGACY_BINDING_ENTRY__',{value:true});}catch{Object.defineProperty(window,'__AGORA_BUYER_LEGACY_BINDING_ENTRY__',{value:true});}
-    Object.defineProperty(window,'__AGORA_TAKE_BUYER_LEGACY_OAUTH__',{value:()=>{const value=proof;proof=null;return value===null?null:JSON.stringify(value);}});
-    for(const event of['pagehide','popstate','hashchange'])addEventListener(event,()=>{proof=null;});
-  })();
-  </script>
+  <script id="buyer-legacy-oauth-entry" src="./assets/6df75e15a59c/pages/buyer.4800b9b29bb9.js"></script>
 
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f8f9fa">
-  <script>(()=>{try{const read=(k,d)=>JSON.parse(localStorage.getItem('flutter.'+k))??d;const dark=read('system_theme',true)?matchMedia('(prefers-color-scheme: dark)').matches:read('dark_mode',false);document.documentElement.dataset.theme=dark?'dark':'light';document.querySelector('meta[name=theme-color]').content=dark?'#0a0a0a':'#f8f9fa';}catch{}})();</script>
-  <meta name="source-commit" content="74c2967740f29140d3ede72606f115774e7efded">
-  <meta name="app-version" content="1.0.5075">
-  <meta name="app-build-number" content="5075">
+  <script src="./assets/6df75e15a59c/pages/buyer.0886ea15b419.js"></script>
+  <meta name="source-commit" content="6df75e15a59c90b912ad9cfbf093fa2da9d9b8bc">
+  <meta name="app-version" content="1.0.5076">
+  <meta name="app-build-number" content="5076">
   <meta name="application-name" content="AgoraMarket 買家">
   <title>AgoraMarket｜買家</title>
   <link rel="manifest" href="/manifest.json">
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="./assets/74c2967740f2/app.css">
-  <script defer src="./assets/74c2967740f2/storefront_readiness.js"></script>
-  <script type="module" src="./assets/74c2967740f2/app-global.js"></script>
-  <link rel="modulepreload" href="./assets/74c2967740f2/core.js">
-  <script type="module" src="./assets/74c2967740f2/app.js"></script>
+  <link rel="stylesheet" href="./assets/6df75e15a59c/app.css">
+  <script defer src="./assets/6df75e15a59c/storefront_readiness.js"></script>
+  <script type="module" src="./assets/6df75e15a59c/app-global.js"></script>
+  <link rel="modulepreload" href="./assets/6df75e15a59c/core.js">
+  <script type="module" src="./assets/6df75e15a59c/app.js"></script>
 </head>
 <body>
   <div id="buyer-app">
