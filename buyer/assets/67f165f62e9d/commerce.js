@@ -1,1 +1,0 @@
-import"./ui-text.js";import"./ui.js";const l=r=>encodeURIComponent(r.id||r.orderId||"");export{favorites}from"./favorites.js";export{cart}from"./cart-page.js";export{checkout}from"./checkout-page.js";export{orders,order,returnOrder,reviewOrder}from"./orders.js";
