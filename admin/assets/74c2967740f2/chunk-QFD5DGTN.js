@@ -1,0 +1,1 @@
+function r(e){let n=e.status;return typeof n=="number"&&n>=400&&n<500&&n!==408&&n!==429}var o=(e,n)=>!e.active()||n.name==="AbortError";async function i(e,n){try{return{kind:"done",value:await n()}}catch(t){if(o(e,t))throw t;return r(t)?{kind:"rejected",error:t}:{kind:"unknown"}}}export{r as a,i as b};

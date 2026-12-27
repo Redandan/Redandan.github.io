@@ -1215,7 +1215,7 @@ html, body { width:100%; height:var(--app-height, 100dvh); overflow:hidden; back
     <div id="ae-icon">&#128274;</div>
     <div id="ae-title">尚未登入</div>
     <div id="ae-msg">請先登入後再進行遊戲</div>
-    <button id="ae-btn" onclick="window.history.back(); window.parent.postMessage({type:'NAV_BACK'}, location.origin);">返回</button>
+    <button id="ae-btn">返回</button>
   </div>
 </div>
 
@@ -1237,6 +1237,10 @@ html, body { width:100%; height:var(--app-height, 100dvh); overflow:hidden; back
     window.location.replace('/tg/slot/');
   }
 })();
+document.getElementById('ae-btn').addEventListener('click', function () {
+  window.history.back();
+  window.parent.postMessage({ type: 'NAV_BACK' }, location.origin);
+});
 </script>
 
 <!--
@@ -1248,9 +1252,9 @@ html, body { width:100%; height:var(--app-height, 100dvh); overflow:hidden; back
 <script src="../_runtime/flutter_adapter.js?v=slot-runtime"></script>
 
 <script type="module">
-import * as THREE from 'https://esm.sh/three@0.160.0';
-import { GLTFLoader } from 'https://esm.sh/three@0.160.0/examples/jsm/loaders/GLTFLoader.js';
-import { DRACOLoader } from 'https://esm.sh/three@0.160.0/examples/jsm/loaders/DRACOLoader.js';
+import * as THREE from '../_vendor/three-0.160.0/three.module.js';
+import { GLTFLoader } from '../_vendor/three-0.160.0/GLTFLoader.js';
+import { DRACOLoader } from '../_vendor/three-0.160.0/DRACOLoader.js';
 import { createViewportManager } from '../_runtime/viewport_manager.js';
 import { createLogManager } from '../_runtime/log_manager.js';
 import { createMenuManager } from '../_runtime/menu_manager.js';
@@ -1486,11 +1490,10 @@ const gltfLoader = new GLTFLoader();
 // Draco mesh-compression decoder.  moon_dance.glb is now Draco-compressed
 // (KHR_draco_mesh_compression in extensionsRequired) — without this loader
 // the GLTFLoader would throw "no DRACOLoader instance provided" on load().
-// gstatic CDN is recommended: it's already cached for most users and saves
-// hosting the ~500 KB decoder files ourselves.  Pinned to the same version
-// three.js 0.160 ships with to avoid decoder/encoder drift.
+// Served from _vendor like every other script here: this origin holds the
+// sign-in.  Same version three.js 0.160 ships with, to avoid decoder drift.
 const dracoLoader = new DRACOLoader();
-dracoLoader.setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.6/');
+dracoLoader.setDecoderPath('../_vendor/draco-1.5.6/');
 gltfLoader.setDRACOLoader(dracoLoader);
 
 // moon_dance.glb uses the KHR_materials_pbrSpecularGlossiness extension which

@@ -122,7 +122,7 @@
         <div class="icon">📡</div>
         <h1>您目前處於離線狀態</h1>
         <p>請檢查您的網路連接，然後重新載入頁面。</p>
-        <a href="/" class="button" onclick="window.location.reload(); return false;">重新載入</a>
+        <a href="/" class="button">重新載入</a>
         
         <div class="tips">
             <h2>提示</h2>
@@ -136,6 +136,10 @@
     </div>
     
     <script>
+        document.querySelector('.button').addEventListener('click', function(event) {
+            event.preventDefault();
+            window.location.reload();
+        });
         // 檢測網路狀態
         window.addEventListener('online', function() {
             window.location.reload();

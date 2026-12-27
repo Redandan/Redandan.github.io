@@ -2,7 +2,8 @@
   "purpose": "Original embedded game dependencies, pinned existing versions, lazy game-only resources",
   "versions": {
     "three": "0.160.0",
-    "draco": "1.5.6"
+    "draco": "1.5.6",
+    "spine-canvas": "4.2.121"
   },
   "files": {
     "three-0.160.0/three.module.js": {
@@ -66,6 +67,20 @@
       "downloadSha256": "d3709b0fb4b8a94bbb1d02b8a2e484f258b0d9c5c5a01f940391f3fe662cd1a4",
       "sha256": "d3709b0fb4b8a94bbb1d02b8a2e484f258b0d9c5c5a01f940391f3fe662cd1a4",
       "bytes": 13898,
+      "localEdits": "none"
+    },
+    "spine-canvas-4.2.121/spine-canvas.js": {
+      "source": "https://unpkg.com/@esotericsoftware/spine-canvas@4.2.121/dist/iife/spine-canvas.js",
+      "downloadSha256": "b9c3d69ad5e1b351c581c62d95453d132e1f87fab936f19f53c681a6a6694b29",
+      "sha256": "b9c3d69ad5e1b351c581c62d95453d132e1f87fab936f19f53c681a6a6694b29",
+      "bytes": 455741,
+      "localEdits": "none"
+    },
+    "spine-canvas-4.2.121/SPINE-LICENSE.txt": {
+      "source": "https://unpkg.com/@esotericsoftware/spine-canvas@4.2.121/LICENSE",
+      "downloadSha256": "435774fb793b0f67892899fc934f98009e64fd90ad3ab964117274e279a0f50e",
+      "sha256": "435774fb793b0f67892899fc934f98009e64fd90ad3ab964117274e279a0f50e",
+      "bytes": 1468,
       "localEdits": "none"
     }
   }

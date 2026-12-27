@@ -54,7 +54,7 @@
       </div>
 
       <div class="deeplink-container">
-        <button class="deeplink-button" id="deeplinkButton" onclick="openDeepLinkApp()">
+        <button class="deeplink-button" id="deeplinkButton">
           打開 TronLink App
         </button>
 
@@ -63,7 +63,7 @@
         </div>
       </div>
 
-      <button class="back-button" onclick="showSelectorPage()">
+      <button class="back-button" id="selectorBackButton">
         ← 返回錢包選擇器
       </button>
     </div>
@@ -589,6 +589,9 @@
     }
 
     // 打开 Deep Link（按钮点击时调用）
+    document.getElementById('deeplinkButton').addEventListener('click', () => openDeepLinkApp());
+    document.getElementById('selectorBackButton').addEventListener('click', () => showSelectorPage());
+
     async function openDeepLinkApp() {
       try {
         // 使用 Deep Link 打开 TronLink App

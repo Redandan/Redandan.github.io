@@ -1174,7 +1174,7 @@ html, body { width:100%; height:var(--app-height, 100dvh); overflow:hidden; back
     <div id="ae-icon">&#128274;</div>
     <div id="ae-title">尚未登入</div>
     <div id="ae-msg">請先登入後再進行遊戲</div>
-    <button id="ae-btn" onclick="window.history.back(); window.parent.postMessage({type:'NAV_BACK'}, location.origin);">返回</button>
+    <button id="ae-btn">返回</button>
   </div>
 </div>
 
@@ -1196,6 +1196,10 @@ html, body { width:100%; height:var(--app-height, 100dvh); overflow:hidden; back
     window.location.replace('/tg/slot/');
   }
 })();
+document.getElementById('ae-btn').addEventListener('click', function () {
+  window.history.back();
+  window.parent.postMessage({ type: 'NAV_BACK' }, location.origin);
+});
 </script>
 
 <!--
@@ -1206,12 +1210,12 @@ html, body { width:100%; height:var(--app-height, 100dvh); overflow:hidden; back
 <script src="../../legacy_auth_guard.js" data-agora-auth-host="game"></script>
 <script src="../_runtime/flutter_adapter.js"></script>
 <!-- Spine canvas runtime (IIFE build) — must load before the game module.
-     The esm.sh ESM bundle is incomplete (AssetManager.Downloader broken);
-     the unpkg IIFE build is the official tested distribution. -->
-<script src="https://unpkg.com/@esotericsoftware/spine-canvas@4.2/dist/iife/spine-canvas.js"></script>
+     The ESM bundle is incomplete (AssetManager.Downloader broken); this is the
+     official IIFE build, unchanged, at the version recorded in _vendor/manifest.json. -->
+<script src="../_vendor/spine-canvas-4.2.121/spine-canvas.js"></script>
 
 <script type="module">
-import * as THREE from 'https://esm.sh/three@0.160.0';
+import * as THREE from '../_vendor/three-0.160.0/three.module.js';
 // Spine 2.5D runtime — loaded as IIFE above; access via window.spine
 const spine = window.spine;
 import { createViewportManager } from '../_runtime/viewport_manager.js';
@@ -1383,7 +1387,7 @@ if (!IS_MOBILE) {
 }
 
 // ===== Spine 2.5D character =====
-// Runtime: @esotericsoftware/spine-canvas@4.2 (IIFE via unpkg, loaded as window.spine)
+// Runtime: @esotericsoftware/spine-canvas@4.2 (IIFE from _vendor, loaded as window.spine)
 //
 // Required assets in ./assets/hero/:
 //   hero.atlas   — TextureAtlas descriptor

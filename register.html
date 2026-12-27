@@ -12,7 +12,7 @@
     <div class="container">
         <div class="toolbar">
             <a class="back-link" href="./#/login"><span aria-hidden="true">←</span><span data-i18n="backToLogin">返回登入</span></a>
-            <button type="button" class="theme-toggle" onclick="toggleTheme()" title="切換主題" aria-label="切換主題"></button>
+            <button type="button" class="theme-toggle" title="切換主題" aria-label="切換主題"></button>
         </div>
         
         <div class="header">
@@ -135,6 +135,7 @@
         let userSourceHost = null;
         
         // 主題切換
+        document.querySelector('.theme-toggle').addEventListener('click', () => toggleTheme());
         function toggleTheme() {
             const currentTheme = document.documentElement.getAttribute('data-theme');
             const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
