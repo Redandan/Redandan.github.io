@@ -1,0 +1,1 @@
+try{const r=(k,d)=>JSON.parse(localStorage.getItem('flutter.'+k))??d,dark=r('system_theme',true)?matchMedia('(prefers-color-scheme: dark)').matches:r('dark_mode',false);if(dark){document.documentElement.style.background='#0a0a0a';document.documentElement.style.color='#f0f0f0';}}catch{}
