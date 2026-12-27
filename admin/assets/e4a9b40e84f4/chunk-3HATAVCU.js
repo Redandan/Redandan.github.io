@@ -1,0 +1,1 @@
+import{a as o}from"./chunk-3XVVJXW4.js";import{b as t}from"./chunk-RULFMJVX.js";import{H as r,g as e,x as m,y as a}from"./chunk-X6UJ2MY3.js";import"./chunk-IS4P46IK.js";import"./chunk-W36CL2QM.js";var P=async i=>{r(),t(i)(e(m,{children:e(a,{title:o("homeTitle"),detail:o("homeHint")})}))};export{P as page};
