@@ -1,0 +1,1 @@
+import{J as r}from"./app-chunk-PM37OBW2.js";function i(l){let e=null,t=!1;const u=()=>{e&&r(null,e),e=null,t=!0};return(n,f)=>{if(!(!l.active()||t)){if(e){r(n,e);return}l.root(o=>{e=o,r(n,o)},u,f)}}}export{i as liveRoot};
