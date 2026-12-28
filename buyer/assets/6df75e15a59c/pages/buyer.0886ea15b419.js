@@ -1,1 +1,0 @@
-(()=>{try{const read=(k,d)=>JSON.parse(localStorage.getItem('flutter.'+k))??d;const dark=read('system_theme',true)?matchMedia('(prefers-color-scheme: dark)').matches:read('dark_mode',false);document.documentElement.dataset.theme=dark?'dark':'light';document.querySelector('meta[name=theme-color]').content=dark?'#0a0a0a':'#f8f9fa';}catch{}})();

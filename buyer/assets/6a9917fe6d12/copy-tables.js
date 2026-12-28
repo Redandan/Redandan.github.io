@@ -1,0 +1,1 @@
+export{_2_copyLocales as copyLocales,_2_copyReady as copyReady,_2_copyTable as copyTable,_2_loadCopy as loadCopy,_2_preloadCopy as preloadCopy,_2_unplannedCopyReads as unplannedCopyReads}from'./core.js';
