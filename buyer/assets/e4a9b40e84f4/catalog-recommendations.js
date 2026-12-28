@@ -1,1 +1,0 @@
-export{_37_bindRecommendationLayout as bindRecommendationLayout,_37_homeRecommendations as homeRecommendations,_37_recommendationMarkup as recommendationMarkup,_37_selectHomeRecommendations as selectHomeRecommendations}from'./core.js';

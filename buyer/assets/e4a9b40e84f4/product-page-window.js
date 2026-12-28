@@ -1,1 +1,0 @@
-export{_34_alignProductWindow as alignProductWindow,_34_captureProductAnchor as captureProductAnchor,_34_cardSnapshot as cardSnapshot,_34_createProductPageWindow as createProductPageWindow,_34_restoreProductAnchor as restoreProductAnchor}from'./core.js';
