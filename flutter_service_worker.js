@@ -8,7 +8,7 @@
 
 'use strict';
 
-const BUILD_VERSION = 'd4a0391b2952';
+const BUILD_VERSION = '2b0258f2762a';
 const LEGACY_FLUTTER_CACHES = new Set([
   'flutter-app-cache',
   'flutter-temp-cache',
