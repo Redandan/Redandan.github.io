@@ -1,0 +1,1 @@
+import{d as r,e}from"./chunk-KBOMTVWZ.js";function c({action:n,kind:t="primary",children:o,...i}){return e("button",{type:"button",class:t,"data-action":n,...i,children:o})}function s(n){let t=document.createElement("div");return r(n,t),[...t.childNodes]}function C(n,t){n.replaceChildren(...s(t))}export{c as a,C as b};
