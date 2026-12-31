@@ -1,8 +1,8 @@
 {
   "app_name": "agora_market",
-  "version": "1.0.5084",
-  "build_number": "5084",
-  "source_commit": "a02a62a934fba1bf085a3a9564089c93870250b7",
+  "version": "1.0.5085",
+  "build_number": "5085",
+  "source_commit": "2df8e81fb3e11a2b46fc73de9e0b55596a06ca01",
   "source_dirty": false,
   "web_session_flags": {
     "AGORA_WEB_SESSION_V2_ENABLED": false,
@@ -12,9 +12,9 @@
   },
   "management_origin": "",
   "entry_flavor": "buyer-html-split",
-  "buyer_source_commit": "a02a62a934fba1bf085a3a9564089c93870250b7",
-  "buyer_asset_path": "assets/a02a62a934fb",
-  "buyer_version": "1.0.5084",
+  "buyer_source_commit": "2df8e81fb3e11a2b46fc73de9e0b55596a06ca01",
+  "buyer_asset_path": "assets/2df8e81fb3e1",
+  "buyer_version": "1.0.5085",
   "release_stage": "awaiting_public_verification",
   "pending_public_verification": [
     "clean-source local release gates and verified production prebuilt delivery, then same-source Pages/production public product UI acceptance"
