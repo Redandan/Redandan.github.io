@@ -1,1 +1,0 @@
-export{_31_describe as describe,_31_element as element,_31_fill as fill,_31_fromMarkup as fromMarkup,_31_markupOf as markupOf,_31_nodes as nodes,_31_painter as painter,_31_signatureOf as signatureOf}from'./core.js';

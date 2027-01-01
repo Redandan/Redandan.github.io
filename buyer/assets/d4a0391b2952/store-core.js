@@ -1,1 +1,0 @@
-export{_14_isLegacyStoreImage as isLegacyStoreImage,_14_shareUrl as shareUrl,_14_sortStoreProducts as sortStoreProducts,_14_storeRating as storeRating,_14_storeSearchBody as storeSearchBody,_14_storeShareText as storeShareText,_14_storeSorts as storeSorts}from'./core.js';
