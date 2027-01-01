@@ -1,10 +1,10 @@
 {
   "app_name": "agora_admin",
-  "version": "1.0.5088",
-  "source_commit": "067b545ee688805ae8e8a1d9390c835fd6806173",
+  "version": "1.0.5089",
+  "source_commit": "2ebe9529b632350aecbb47b4cd116bdd54589a7b",
   "source_dirty": false,
-  "build_number": "5088",
-  "asset_path": "assets/067b545ee688",
+  "build_number": "5089",
+  "asset_path": "assets/2ebe9529b632",
   "web_session_flags": {
     "AGORA_WEB_SESSION_V2_ENABLED": false,
     "AGORA_WEB_SESSION_V2_RECOVERY_AVAILABLE": false,
