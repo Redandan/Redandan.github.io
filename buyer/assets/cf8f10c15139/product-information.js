@@ -1,0 +1,1 @@
+export{_37_ProductInformation as ProductInformation,_37_ProductSummary as ProductSummary,_37_ProductTrust as ProductTrust,_37_bindProductInformation as bindProductInformation,_37_categoryLabel as categoryLabel}from'./core.js';

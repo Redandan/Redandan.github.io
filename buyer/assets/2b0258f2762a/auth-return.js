@@ -1,1 +1,0 @@
-export{_20_consumeAuthReturnTarget as consumeAuthReturnTarget,_20_normalizeAuthReturnTarget as normalizeAuthReturnTarget,_20_rememberAuthReturnTarget as rememberAuthReturnTarget}from'./core.js';
